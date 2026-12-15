@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+from data_validation import nonnegative_numeric
 import plotly.express as px
 from pathlib import Path
 
@@ -21,7 +22,11 @@ def capacity(value):
     return 'Unknown' if pd.isna(value) else f'{value:,.0f}'
 
 def numeric(df, col):
-    df[col] = pd.to_numeric(df[col], errors='coerce')
+    try:
+        df[col] = nonnegative_numeric(df[col], field=col)
+    except ValueError as exc:
+        st.error(str(exc))
+        st.stop()
     return df
 
 st.sidebar.title('🌐 FACO')
@@ -50,7 +55,7 @@ if page == 'Global Overview':
 elif page == 'Frontier Lab Intelligence':
     st.title('Frontier Lab Intelligence')
     summary = numeric(read('lab_infrastructure_summary.csv'), 'associated_h100e')
-    details = read('lab_infrastructure_details.csv')
+    details = numeric(read('lab_infrastructure_details.csv'), 'current_h100e')
     role = st.radio('Relationship Role', ['user','owner'], horizontal=True)
     view = summary[(summary.scenario == KEYS[scenario]) & (summary.role == role)]
     st.warning('Associated site capacity is not allocated compute. Do not sum across laboratories.')
