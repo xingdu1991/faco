@@ -31,7 +31,7 @@ def numeric(df, col):
 
 st.sidebar.title('🌐 FACO')
 st.sidebar.caption('v0.6.5 | Public Research Preview')
-page = st.sidebar.radio('Navigation', ['Global Overview', 'Frontier Lab Intelligence', 'Infrastructure Growth', 'Knowledge Graph', 'Compute Forecast', 'Training Compute', 'Asset Resolution', 'About & Methodology'])
+page = st.sidebar.radio('Navigation', ['Global Overview', 'Frontier Lab Intelligence', 'Infrastructure Growth', 'Knowledge Graph', 'Compute Forecast', 'Training Compute', 'Asset Resolution', 'Evidence Explorer', 'About & Methodology'])
 SCENARIOS = {'Strict':['confident'], 'Moderate':['confident','likely'], 'Inclusive':['confident','likely','speculative','unknown']}
 KEYS = {'Strict':'confident_only','Moderate':'confident_and_likely','Inclusive':'all_reported'}
 scenario = st.sidebar.selectbox('Evidence Scenario', list(SCENARIOS), index=1) if page == 'Frontier Lab Intelligence' else 'Moderate'
@@ -140,6 +140,10 @@ elif page == 'Asset Resolution':
 elif page == 'Knowledge Graph':
     from graph_explorer import render_graph
     render_graph()
+
+elif page == 'Evidence Explorer':
+    from evidence_explorer import render_evidence
+    render_evidence(read('datacenter_assets.csv'), read('datacenter_relationships.csv'))
 
 elif page == 'About & Methodology':
     st.title('About FACO')
