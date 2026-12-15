@@ -3,6 +3,7 @@ DATA = Path(__file__).resolve().parent / "data"
 
 import streamlit as st
 import pandas as pd
+from forecast_scenario import adjust_sites, aggregate_sites
 import plotly.express as px
 
 
@@ -15,47 +16,7 @@ def render_forecast():
         "source projections. Not a global census."
     )
 
-    total = pd.read_csv(
-        DATA / "global_compute_forecast.csv",
-        parse_dates=["date"]
-    )
-
-    country = pd.read_csv(
-        DATA / "country_compute_forecast.csv",
-        parse_dates=["date"]
-    )
-
-    sites = pd.read_csv(
-        DATA / "datacenter_forecast.csv",
-        parse_dates=["date"]
-    )
-
-    total = total.sort_values("date")
-
-    baseline = total.iloc[0]
-    latest = total.iloc[-1]
-
-    a, b, c, d = st.columns(4)
-
-    a.metric(
-        "Baseline H100e",
-        f"{baseline.h100e / 1e6:.2f}M"
-    )
-
-    b.metric(
-        "2030 Scenario",
-        f"{latest.h100e / 1e6:.2f}M"
-    )
-
-    c.metric(
-        "Growth Multiple",
-        f"{latest.h100e / baseline.h100e:.2f}x"
-    )
-
-    d.metric(
-        "Tracked Sites",
-        int(latest.sites)
-    )
+    sites = pd.read_csv(DATA / "datacenter_forecast.csv", parse_dates=["date"])
 
     # Scenario controls
 
@@ -79,42 +40,24 @@ def render_forecast():
         step=3
     )
 
-    scenario = total[["date", "h100e"]].copy()
+    try:
+        source_sites = adjust_sites(sites)
+        sites = adjust_sites(sites, realization, delay)
+        source, _, _ = aggregate_sites(source_sites)
+        total, country, concentration = aggregate_sites(sites)
+    except ValueError as exc:
+        st.error(str(exc))
+        st.stop()
 
-    shifted = scenario.rename(
-        columns={"h100e": "delayed_capacity"}
-    )
-
-    shifted["date"] = (
-        shifted["date"]
-        + pd.DateOffset(months=delay)
-    )
-
-    scenario = pd.merge_asof(
-        scenario.sort_values("date"),
-        shifted.sort_values("date"),
-        on="date",
-        direction="backward"
-    )
-
-    scenario["delayed_capacity"] = (
-        scenario.delayed_capacity.fillna(
-            baseline.h100e
-        )
-    )
-
-    scenario["adjusted_h100e"] = (
-        baseline.h100e
-        + realization * (
-            scenario.delayed_capacity
-            - baseline.h100e
-        )
-    )
-
-    st.metric(
-        "Adjusted End-of-Horizon Capacity",
-        f"{scenario.iloc[-1].adjusted_h100e / 1e6:.2f}M"
-    )
+    scenario = source[["date", "h100e"]].merge(
+        total[["date", "h100e"]].rename(columns={"h100e": "adjusted_h100e"}),
+        on="date", validate="one_to_one")
+    baseline, latest = total.iloc[0], total.iloc[-1]
+    a, b, c, d = st.columns(4)
+    a.metric("Baseline H100e", f"{baseline.h100e / 1e6:.2f}M")
+    b.metric("End-of-Horizon Scenario", f"{latest.h100e / 1e6:.2f}M")
+    c.metric("Growth Multiple", f"{latest.h100e / baseline.h100e:.2f}x" if baseline.h100e else "N/A")
+    d.metric("Tracked Sites", int(latest.sites))
 
     fig = px.line(
         scenario,
@@ -134,12 +77,8 @@ def render_forecast():
 
     st.plotly_chart(fig, use_container_width=True)
 
-    st.info(
-        "Scenario controls apply only to the "
-        "aggregate capacity curve. Country and "
-        "project charts below retain the original "
-        "source forecast."
-    )
+    st.info("All scenario outputs use the same adjusted site-level capacity. "
+            "Delays shift the source capacity curve; realization scales net change from baseline.")
 
     # Geographic distribution
 
@@ -160,9 +99,6 @@ def render_forecast():
         country.date == selected_date
     ].copy()
 
-    view["share"] = (
-        view.h100e / view.h100e.sum()
-    )
 
     fig = px.choropleth(
         view,
@@ -191,35 +127,16 @@ def render_forecast():
 
     st.subheader("Jurisdiction Concentration")
 
-    country["share"] = (
-        country.h100e
-        / country.groupby("date").h100e.transform("sum")
-    )
-
-    country["share_squared"] = country.share ** 2
-
-    concentration = (
-        country.groupby("date")["share_squared"]
-        .sum()
-        .reset_index(name="hhi")
-    )
-
-    concentration["hhi"] *= 10000
-
-    concentration["effective_jurisdictions"] = (
-        10000 / concentration.hhi
-    )
-
     a, b = st.columns(2)
 
     a.metric(
         "Baseline HHI",
-        f"{concentration.iloc[0].hhi:,.0f}"
+        f"{concentration.iloc[0].hhi:,.0f}" if pd.notna(concentration.iloc[0].hhi) else "N/A"
     )
 
     b.metric(
-        "2030 Scenario HHI",
-        f"{concentration.iloc[-1].hhi:,.0f}"
+        "End-of-Horizon Scenario HHI",
+        f"{concentration.iloc[-1].hhi:,.0f}" if pd.notna(concentration.iloc[-1].hhi) else "N/A"
     )
 
     fig = px.line(
@@ -289,6 +206,9 @@ def render_forecast():
         use_container_width=True
     )
 
+    growth["realization"] = realization
+    growth["delay_months"] = delay
+    growth["forecast_date"] = selected_date
     st.download_button(
         "Download Project Contributions",
         growth.to_csv(index=False),
