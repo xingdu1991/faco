@@ -29,10 +29,7 @@ st.sidebar.caption('v0.6.5 | Public Research Preview')
 page = st.sidebar.radio('Navigation', ['Global Overview', 'Frontier Lab Intelligence', 'Infrastructure Growth', 'Knowledge Graph', 'Compute Forecast', 'Training Compute', 'Asset Resolution', 'About & Methodology'])
 SCENARIOS = {'Strict':['confident'], 'Moderate':['confident','likely'], 'Inclusive':['confident','likely','speculative','unknown']}
 KEYS = {'Strict':'confident_only','Moderate':'confident_and_likely','Inclusive':'all_reported'}
-scenario = st.sidebar.selectbox('Evidence Scenario', list(SCENARIOS), index=2) if page == 'Frontier Lab Intelligence' else 'Inclusive'
-if st.sidebar.button('Reload local data'):
-    st.cache_data.clear()
-    st.rerun()
+scenario = st.sidebar.selectbox('Evidence Scenario', list(SCENARIOS), index=1) if page == 'Frontier Lab Intelligence' else 'Moderate'
 
 if page == 'Global Overview':
     st.title('Global Infrastructure Overview')
