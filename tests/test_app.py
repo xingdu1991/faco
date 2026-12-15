@@ -39,6 +39,7 @@ def test_growth_distinguishes_same_name_assets(tmp_path):
     data = tmp_path / "data"
     data.mkdir()
     (tmp_path / "app.py").write_text((ROOT / "app.py").read_text())
+    (tmp_path / "data_validation.py").write_text((ROOT / "data_validation.py").read_text())
     pd.DataFrame([
         {"asset_id": "a", "name": "Shared Name", "country": "USA", "current_h100e": 100},
         {"asset_id": "b", "name": "Shared Name", "country": "Germany", "current_h100e": 50},
