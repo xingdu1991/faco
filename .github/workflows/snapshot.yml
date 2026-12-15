@@ -1,0 +1,25 @@
+name: Snapshot inventory
+on:
+  push:
+    branches: [main, 'feature/v0.8-integration']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate manifest
+        run: |
+          python -m provenance.snapshot --output-dir snapshots
+          python -c 'import json, os, pathlib; p = pathlib.Path("snapshots"); files = list(p.glob("*.json")); assert len(files) == 1; m = json.loads(files[0].read_text()); (p / "revision.json").write_text(json.dumps({"git_commit": os.environ["GITHUB_SHA"], "snapshot_id": m["snapshot_id"]}, indent=2) + "\n"); print("Snapshot:", m["snapshot_id"]); print("Artifacts:", len(m["artifacts"]))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snapshot-inventory-${{ github.sha }}
+          path: snapshots/*.json
+          if-no-files-found: error
+          retention-days: 90
