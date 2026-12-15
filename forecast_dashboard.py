@@ -3,6 +3,7 @@ DATA = Path(__file__).resolve().parent / "data"
 
 import streamlit as st
 import pandas as pd
+from data_validation import nonnegative_numeric
 import plotly.express as px
 
 
@@ -29,6 +30,13 @@ def render_forecast():
         DATA / "datacenter_forecast.csv",
         parse_dates=["date"]
     )
+
+    try:
+        for frame, label in [(total, "global"), (country, "country"), (sites, "site")]:
+            frame["h100e"] = nonnegative_numeric(frame["h100e"], field=f"{label} forecast h100e")
+    except ValueError as exc:
+        st.error(str(exc))
+        st.stop()
 
     total = total.sort_values("date")
 
