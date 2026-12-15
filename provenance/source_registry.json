@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "epoch_ai_data_centers",
+      "publisher": "Epoch AI",
+      "title": "AI Data Centers",
+      "url": "https://epoch.ai/data/ai-data-centers",
+      "documented_retrieval_date": "2026-12-14",
+      "license_status": "pending_verification",
+      "license_version": null
+    },
+    {
+      "source_id": "epoch_ai_gpu_clusters",
+      "publisher": "Epoch AI",
+      "title": "GPU Clusters",
+      "url": "https://epoch.ai/data/gpu-clusters",
+      "documented_retrieval_date": null,
+      "license_status": "pending_verification",
+      "license_version": null
+    },
+    {
+      "source_id": "epoch_ai_models",
+      "publisher": "Epoch AI",
+      "title": "AI Models",
+      "url": "https://epoch.ai/data/ai-models",
+      "documented_retrieval_date": null,
+      "license_status": "pending_verification",
+      "license_version": null
+    }
+  ]
+}
