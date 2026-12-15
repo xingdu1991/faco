@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+raw/
+*.log
+.pytest_cache/

@@ -1,0 +1,1662 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d3" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="d2" for="node" attr.name="h100e" attr.type="double" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="epoch_dc:d4bd7733fff8f158c9f4">
+      <data key="d0">Colossus 2</data>
+      <data key="d1">data_center</data>
+      <data key="d2">1475492.6730672056</data>
+    </node>
+    <node id="country:United States of America">
+      <data key="d0">United States of America</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:0272cf6b9f38323118fd">
+      <data key="d0">OpenAI Stargate Abilene</data>
+      <data key="d1">data_center</data>
+      <data key="d2">1018696.3112683172</data>
+    </node>
+    <node id="epoch_dc:f707ab4482d1e3cb22c1">
+      <data key="d0">Anthropic-Amazon New Carlisle</data>
+      <data key="d1">data_center</data>
+      <data key="d2">818428.4992420415</data>
+    </node>
+    <node id="epoch_dc:56b731c22d1ead21e2f8">
+      <data key="d0">Meta Prometheus</data>
+      <data key="d1">data_center</data>
+      <data key="d2">770145.528044467</data>
+    </node>
+    <node id="epoch_dc:bea870b7dc1266456d72">
+      <data key="d0">Microsoft Fairwater Atlanta</data>
+      <data key="d1">data_center</data>
+      <data key="d2">768768.7220818596</data>
+    </node>
+    <node id="epoch_dc:024cd8309ce70f23483b">
+      <data key="d0">Google Pryor (North)</data>
+      <data key="d1">data_center</data>
+      <data key="d2">636685.1945426983</data>
+    </node>
+    <node id="epoch_dc:4f0d3869db2bf641b2e8">
+      <data key="d0">DayOne Nusajaya</data>
+      <data key="d1">data_center</data>
+      <data key="d2">583836.7862556847</data>
+    </node>
+    <node id="country:Malaysia">
+      <data key="d0">Malaysia</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:f77555b497f8ddd61692">
+      <data key="d0">DayOne Kempas</data>
+      <data key="d1">data_center</data>
+      <data key="d2">480638.7064173825</data>
+    </node>
+    <node id="epoch_dc:8f6b83ea243a91e897e3">
+      <data key="d0">Microsoft Fairwater Wisconsin</data>
+      <data key="d1">data_center</data>
+      <data key="d2">445679.63617988885</data>
+    </node>
+    <node id="epoch_dc:ac96d5cb30802a284fe8">
+      <data key="d0">Google Fort Wayne</data>
+      <data key="d1">data_center</data>
+      <data key="d2">383021.72814552806</data>
+    </node>
+    <node id="epoch_dc:6b9f00186b363ccbb12c">
+      <data key="d0">Google Columbus</data>
+      <data key="d1">data_center</data>
+      <data key="d2">331985.85144012125</data>
+    </node>
+    <node id="epoch_dc:4266e9fdadd3c4320d41">
+      <data key="d0">Google New Albany</data>
+      <data key="d1">data_center</data>
+      <data key="d2">323900.9600808489</data>
+    </node>
+    <node id="epoch_dc:f97c467bed68905daad3">
+      <data key="d0">Anthropic Lake Mariner</data>
+      <data key="d1">data_center</data>
+      <data key="d2">292829.71197574533</data>
+    </node>
+    <node id="epoch_dc:368fd614e4746b71c68f">
+      <data key="d0">Google Mesa</data>
+      <data key="d1">data_center</data>
+      <data key="d2">289540.17180394137</data>
+    </node>
+    <node id="epoch_dc:83fe006ae4224bba5706">
+      <data key="d0">Google Red Oak</data>
+      <data key="d1">data_center</data>
+      <data key="d2">279434.0576048509</data>
+    </node>
+    <node id="epoch_dc:e546a66c957288c74a92">
+      <data key="d0">Colossus 1</data>
+      <data key="d1">data_center</data>
+      <data key="d2">275795.85649317835</data>
+    </node>
+    <node id="epoch_dc:2bafa839628560246bf2">
+      <data key="d0">Google Council Bluffs (East)</data>
+      <data key="d1">data_center</data>
+      <data key="d2">255684.68923698837</data>
+    </node>
+    <node id="epoch_dc:18a07cadcef84bf81a74">
+      <data key="d0">CoreWeave Denton TX</data>
+      <data key="d1">data_center</data>
+      <data key="d2">252652.85497726125</data>
+    </node>
+    <node id="epoch_dc:10656b37698920566330">
+      <data key="d0">OpenAI Stargate UAE</data>
+      <data key="d1">data_center</data>
+      <data key="d2">252652.85497726125</data>
+    </node>
+    <node id="country:United Arab Emirates">
+      <data key="d0">United Arab Emirates</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:40a4dc3cb80f10b749a3">
+      <data key="d0">QTS Richmond 1</data>
+      <data key="d1">data_center</data>
+      <data key="d2">242546.7407781708</data>
+    </node>
+    <node id="epoch_dc:425bb8bc2cbe9e496d12">
+      <data key="d0">Bridge Data Centres MY06</data>
+      <data key="d1">data_center</data>
+      <data key="d2">221051.54118241536</data>
+    </node>
+    <node id="epoch_dc:f4704755e4f7e5d96966">
+      <data key="d0">Meta Rosemount</data>
+      <data key="d1">data_center</data>
+      <data key="d2">215675.11520970188</data>
+    </node>
+    <node id="epoch_dc:a7bb87730f2608d0dbe3">
+      <data key="d0">Amazon Madison Mega Site</data>
+      <data key="d1">data_center</data>
+      <data key="d2">214348.14354550533</data>
+    </node>
+    <node id="epoch_dc:6b830635f02e27a66ec4">
+      <data key="d0">Google Bristow</data>
+      <data key="d1">data_center</data>
+      <data key="d2">209860.53562405257</data>
+    </node>
+    <node id="epoch_dc:20bb107831bdcfbe6e1e">
+      <data key="d0">Microsoft Goodyear</data>
+      <data key="d1">data_center</data>
+      <data key="d2">205154.11824153617</data>
+    </node>
+    <node id="epoch_dc:1bd3b20da6e852e44926">
+      <data key="d0">Meta Jeffersonville</data>
+      <data key="d1">data_center</data>
+      <data key="d2">203132.89540171804</data>
+    </node>
+    <node id="epoch_dc:a928ffe6d42e4eda6bcf">
+      <data key="d0">Google Kansas City East</data>
+      <data key="d1">data_center</data>
+      <data key="d2">202627.5896917635</data>
+    </node>
+    <node id="epoch_dc:12669ea3c5d6b715d02e">
+      <data key="d0">Meta Temple</data>
+      <data key="d1">data_center</data>
+      <data key="d2">202472.98777125112</data>
+    </node>
+    <node id="epoch_dc:4be183cf44d89fe579e4">
+      <data key="d0">AWS New Albany</data>
+      <data key="d1">data_center</data>
+      <data key="d2">201111.67256189996</data>
+    </node>
+    <node id="epoch_dc:5266a66283bfd837dbda">
+      <data key="d0">Google Omaha</data>
+      <data key="d1">data_center</data>
+      <data key="d2">198585.14401212733</data>
+    </node>
+    <node id="epoch_dc:8656e9fee905c9b888da">
+      <data key="d0">Google Lincoln</data>
+      <data key="d1">data_center</data>
+      <data key="d2">197574.53259221828</data>
+    </node>
+    <node id="epoch_dc:e7ca6171124f1f69ac55">
+      <data key="d0">QTS Richmond 2</data>
+      <data key="d1">data_center</data>
+      <data key="d2">182920.66700353715</data>
+    </node>
+    <node id="epoch_dc:3216305462c8f258f968">
+      <data key="d0">Google The Dalles</data>
+      <data key="d1">data_center</data>
+      <data key="d2">175341.0813542193</data>
+    </node>
+    <node id="epoch_dc:77b68a1a53adb707bb0b">
+      <data key="d0">QTS Richmond 3</data>
+      <data key="d1">data_center</data>
+      <data key="d2">174835.77564426477</data>
+    </node>
+    <node id="epoch_dc:96f89ee8a2251e346b72">
+      <data key="d0">Meta Montgomery</data>
+      <data key="d1">data_center</data>
+      <data key="d2">174517.43304699342</data>
+    </node>
+    <node id="epoch_dc:daecc6d7779129abe98f">
+      <data key="d0">Meta Kuna</data>
+      <data key="d1">data_center</data>
+      <data key="d2">173247.67205659422</data>
+    </node>
+    <node id="epoch_dc:5d0b4bf8f62ae660142f">
+      <data key="d0">Meta Cheyenne</data>
+      <data key="d1">data_center</data>
+      <data key="d2">172814.5528044467</data>
+    </node>
+    <node id="epoch_dc:fe843053737bc1165393">
+      <data key="d0">Amazon Ridgeland</data>
+      <data key="d1">data_center</data>
+      <data key="d2">171298.6356745831</data>
+    </node>
+    <node id="epoch_dc:dbc6b4235095442bafe3">
+      <data key="d0">Meta Huntsville</data>
+      <data key="d1">data_center</data>
+      <data key="d2">166760.9903991915</data>
+    </node>
+    <node id="epoch_dc:beae964137925514cc90">
+      <data key="d0">Coreweave Helios</data>
+      <data key="d1">data_center</data>
+      <data key="d2">159551.768236855</data>
+    </node>
+    <node id="epoch_dc:5b79a85854ad6478eed9">
+      <data key="d0">Microsoft Project Osmium</data>
+      <data key="d1">data_center</data>
+      <data key="d2">155634.15866599293</data>
+    </node>
+    <node id="epoch_dc:c7448cf811da223acee6">
+      <data key="d0">YTL Johor</data>
+      <data key="d1">data_center</data>
+      <data key="d2">153532.0869125821</data>
+    </node>
+    <node id="epoch_dc:d3340535dee89914dd61">
+      <data key="d0">Meta Eagle Mountain</data>
+      <data key="d1">data_center</data>
+      <data key="d2">151354.21930267813</data>
+    </node>
+    <node id="epoch_dc:9cc3ee76a6b6bf22944d">
+      <data key="d0">Meta Aiken</data>
+      <data key="d1">data_center</data>
+      <data key="d2">147043.96159676605</data>
+    </node>
+    <node id="epoch_dc:2f580c287b7596759b56">
+      <data key="d0">Google Midlothian</data>
+      <data key="d1">data_center</data>
+      <data key="d2">143581.1015664477</data>
+    </node>
+    <node id="epoch_dc:515d6b841006abbe3768">
+      <data key="d0">Google Storey County</data>
+      <data key="d1">data_center</data>
+      <data key="d2">133906.01313794847</data>
+    </node>
+    <node id="epoch_dc:6f95624e49f0cc1844d9">
+      <data key="d0">Meta Los Lunas</data>
+      <data key="d1">data_center</data>
+      <data key="d2">133906.01313794847</data>
+    </node>
+    <node id="epoch_dc:94dbe8948195b5429d4c">
+      <data key="d0">Google Lancaster</data>
+      <data key="d1">data_center</data>
+      <data key="d2">130368.8731682668</data>
+    </node>
+    <node id="epoch_dc:2fb6117e6f1c445c0783">
+      <data key="d0">Meta-QTS Hillsboro 2</data>
+      <data key="d1">data_center</data>
+      <data key="d2">123839.0</data>
+    </node>
+    <node id="epoch_dc:865bfff1c3706fdddcd4">
+      <data key="d0">Google Waltham Cross</data>
+      <data key="d1">data_center</data>
+      <data key="d2">123799.898938858</data>
+    </node>
+    <node id="country:United Kingdom">
+      <data key="d0">United Kingdom</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:3075360618dc4aa99019">
+      <data key="d0">Google Arcola</data>
+      <data key="d1">data_center</data>
+      <data key="d2">108135.4219302678</data>
+    </node>
+    <node id="epoch_dc:fc2dfaa647e391d65969">
+      <data key="d0">VNET Bayin Ulanqab</data>
+      <data key="d1">data_center</data>
+      <data key="d2">107630.11622031328</data>
+    </node>
+    <node id="country:China">
+      <data key="d0">China</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:ffca7cde27bc8f50a826">
+      <data key="d0">Google Papillion</data>
+      <data key="d1">data_center</data>
+      <data key="d2">100555.83628094998</data>
+    </node>
+    <node id="epoch_dc:a8887506cf41ada56f71">
+      <data key="d0">Meta Gallatin</data>
+      <data key="d1">data_center</data>
+      <data key="d2">99545.22486104092</data>
+    </node>
+    <node id="epoch_dc:d3805276c65dd7d4d43e">
+      <data key="d0">CoreWeave Ellendale ND</data>
+      <data key="d1">data_center</data>
+      <data key="d2">93481.55634158666</data>
+    </node>
+    <node id="epoch_dc:d7fb44576747b0fdffe5">
+      <data key="d0">Meta Sarpy</data>
+      <data key="d1">data_center</data>
+      <data key="d2">91965.63921172309</data>
+    </node>
+    <node id="epoch_dc:8d86f0e6c9108698885f">
+      <data key="d0">CoreWeave Chester VA</data>
+      <data key="d1">data_center</data>
+      <data key="d2">88428.49924204143</data>
+    </node>
+    <node id="epoch_dc:93a6f5af24f58e6ace43">
+      <data key="d0">Oracle Batam</data>
+      <data key="d1">data_center</data>
+      <data key="d2">84386.05356240526</data>
+    </node>
+    <node id="country:Indonesia">
+      <data key="d0">Indonesia</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:340ff1ca9acede0e42be">
+      <data key="d0">AWS Berwick</data>
+      <data key="d1">data_center</data>
+      <data key="d2">81354.21930267812</data>
+    </node>
+    <node id="epoch_dc:083981c2ef7fbc80bd99">
+      <data key="d0">Huawei Horinger</data>
+      <data key="d1">data_center</data>
+      <data key="d2">81043.96159676605</data>
+    </node>
+    <node id="epoch_dc:4be283a117b02a1056e3">
+      <data key="d0">CoreWeave Marble NC</data>
+      <data key="d1">data_center</data>
+      <data key="d2">78827.6907529055</data>
+    </node>
+    <node id="epoch_dc:9b34ae9b322ad4ebbf29">
+      <data key="d0">Core42 Lake Mariner</data>
+      <data key="d1">data_center</data>
+      <data key="d2">71753.4108135422</data>
+    </node>
+    <node id="epoch_dc:758cca2297ba8ce2107e">
+      <data key="d0">China Unicom Hohhot</data>
+      <data key="d1">data_center</data>
+      <data key="d2">70976.84133400707</data>
+    </node>
+    <node id="epoch_dc:d1f116b0f4fc4d63fdb0">
+      <data key="d0">Microsoft SAT40</data>
+      <data key="d1">data_center</data>
+      <data key="d2">64679.13087417888</data>
+    </node>
+    <node id="epoch_dc:33067ce31ae906a3c99d">
+      <data key="d0">STACK Infrastructure NVA02</data>
+      <data key="d1">data_center</data>
+      <data key="d2">61141.99090449722</data>
+    </node>
+    <node id="epoch_dc:4b14fcd573612fc4e5d1">
+      <data key="d0">Microsoft-Nebius New Jersey</data>
+      <data key="d1">data_center</data>
+      <data key="d2">56846.89236988378</data>
+    </node>
+    <node id="epoch_dc:d1b68e6aeb79f0211cf7">
+      <data key="d0">Huawei Wuhu</data>
+      <data key="d1">data_center</data>
+      <data key="d2">52830.72258716523</data>
+    </node>
+    <node id="epoch_dc:a29900e4a5fd1f08fe06">
+      <data key="d0">CoreWeave Norway</data>
+      <data key="d1">data_center</data>
+      <data key="d2">50773.11773623042</data>
+    </node>
+    <node id="country:Norway">
+      <data key="d0">Norway</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:9ba2ef82f42745ea5fd3">
+      <data key="d0">Nebius Mantsala</data>
+      <data key="d1">data_center</data>
+      <data key="d2">48527.92066700354</data>
+    </node>
+    <node id="country:Finland">
+      <data key="d0">Finland</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:1ccd94eacbe4b4b39bdb">
+      <data key="d0">Envision Galaxy Ulanqab</data>
+      <data key="d1">data_center</data>
+      <data key="d2">47931.27842344619</data>
+    </node>
+    <node id="epoch_dc:57798f8cdd90f64d4695">
+      <data key="d0">Southgate Melbourne</data>
+      <data key="d1">data_center</data>
+      <data key="d2">46488.12531581607</data>
+    </node>
+    <node id="country:Australia">
+      <data key="d0">Australia</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:03b972ec9ca046523eb4">
+      <data key="d0">Stream Phoenix</data>
+      <data key="d1">data_center</data>
+      <data key="d2">46134.4113188479</data>
+    </node>
+    <node id="epoch_dc:2d5745fcf9bbcef7db88">
+      <data key="d0">Microsoft SAT14</data>
+      <data key="d1">data_center</data>
+      <data key="d2">45174.33046993431</data>
+    </node>
+    <node id="epoch_dc:69b68942f5571208eb84">
+      <data key="d0">Vantage TX1</data>
+      <data key="d1">data_center</data>
+      <data key="d2">38706.417382516425</data>
+    </node>
+    <node id="epoch_dc:0be2edb886fddb8703d5">
+      <data key="d0">China Mobile Horinger</data>
+      <data key="d1">data_center</data>
+      <data key="d2">34916.6245578575</data>
+    </node>
+    <node id="epoch_dc:5bd145a487c97f6bf5fb">
+      <data key="d0">Mistral Bruyères-le-Châtel</data>
+      <data key="d1">data_center</data>
+      <data key="d2">34866.09398686205</data>
+    </node>
+    <node id="country:France">
+      <data key="d0">France</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:78e8b1681c14f84d10c8">
+      <data key="d0">CoreWeave Dalton 1 &amp; 2</data>
+      <data key="d1">data_center</data>
+      <data key="d2">32238.504295098533</data>
+    </node>
+    <node id="epoch_dc:7ac8b712ec76412b4e1b">
+      <data key="d0">Alibaba Zhangbei</data>
+      <data key="d1">data_center</data>
+      <data key="d2">31884.79029813037</data>
+    </node>
+    <node id="epoch_dc:47ebdf4c8d0fe4481538">
+      <data key="d0">Start Campus Sines Data Campus</data>
+      <data key="d1">data_center</data>
+      <data key="d2">31834.259727134915</data>
+    </node>
+    <node id="country:Portugal">
+      <data key="d0">Portugal</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:f30f22947c09bc416c25">
+      <data key="d0">xAI QTS Atlanta</data>
+      <data key="d1">data_center</data>
+      <data key="d2">11470.43961596766</data>
+    </node>
+    <node id="epoch_dc:01d625778d4e6157254b">
+      <data key="d0">Nscale Keflavik</data>
+      <data key="d1">data_center</data>
+      <data key="d2">5821.121778676099</data>
+    </node>
+    <node id="country:Iceland">
+      <data key="d0">Iceland</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:2b2b39bd088d20d26d0c">
+      <data key="d0">Anthropic Abernathy</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:3786327a89fbf3bb5723">
+      <data key="d0">Anthropic Barber Lake</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:42c4f85d08d864e81ad0">
+      <data key="d0">Anthropic River Bend</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:581607d055200292835d">
+      <data key="d0">CoreWeave Lancaster Greenfield site</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:641072dcd54abe282c4d">
+      <data key="d0">CoreWeave Muskogee OK</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:429ea379c5bc78756b64">
+      <data key="d0">Crusoe Abilene Expansion</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:a52b4d1688c7bd978229">
+      <data key="d0">EcoDataCenter 2</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="country:Sweden">
+      <data key="d0">Sweden</data>
+      <data key="d1">jurisdiction</data>
+    </node>
+    <node id="epoch_dc:e107f49b0e97fd319423">
+      <data key="d0">Goodnight</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:3973048b9585273ab558">
+      <data key="d0">Google Cedar Rapids</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:3880f5dfbe7aedb0925d">
+      <data key="d0">Meta Bowling Green</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:4b7675e720a72c2913ef">
+      <data key="d0">Meta Hyperion</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:69c792d33e6c9a9e4a5d">
+      <data key="d0">Microsoft Narvik Norway</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:0d2953ed58305a265217">
+      <data key="d0">OpenAI Stargate Lordstown</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:5227b4059ab0b6dc0dd2">
+      <data key="d0">OpenAI Stargate Michigan</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:a35e342efe0b7689feb2">
+      <data key="d0">OpenAI Stargate Milam</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:b76a986a0930cfb5d379">
+      <data key="d0">OpenAI Stargate New Mexico</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:6239e77e00b104e42a63">
+      <data key="d0">OpenAI Stargate Shackelford</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:8d4b67e047a689dfd69f">
+      <data key="d0">OpenAI Stargate Wisconsin</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:2b9d162684a4a18a8083">
+      <data key="d0">QTS Cedar Rapids</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="epoch_dc:088602e0527dd996d636">
+      <data key="d0">QTS Eagle Mountain</data>
+      <data key="d1">data_center</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="org:SpaceXAI">
+      <data key="d0">SpaceXAI</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Anthropic">
+      <data key="d0">Anthropic</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Cursor">
+      <data key="d0">Cursor</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Reflection">
+      <data key="d0">Reflection</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Oracle">
+      <data key="d0">Oracle</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:OpenAI">
+      <data key="d0">OpenAI</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Amazon">
+      <data key="d0">Amazon</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Meta">
+      <data key="d0">Meta</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Microsoft">
+      <data key="d0">Microsoft</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Google">
+      <data key="d0">Google</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Google DeepMind">
+      <data key="d0">Google DeepMind</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:AI XPV Platform">
+      <data key="d0">AI XPV Platform</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:CoreWeave">
+      <data key="d0">CoreWeave</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:G42">
+      <data key="d0">G42</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:ByteDance">
+      <data key="d0">ByteDance</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Tencent">
+      <data key="d0">Tencent</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Huawei">
+      <data key="d0">Huawei</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Core42">
+      <data key="d0">Core42</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:China Unicom">
+      <data key="d0">China Unicom</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Nebius">
+      <data key="d0">Nebius</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Firmus">
+      <data key="d0">Firmus</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:China Mobile">
+      <data key="d0">China Mobile</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Mistral AI">
+      <data key="d0">Mistral AI</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Alibaba">
+      <data key="d0">Alibaba</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Nscale">
+      <data key="d0">Nscale</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Cipher Mining">
+      <data key="d0">Cipher Mining</data>
+      <data key="d1">organization</data>
+    </node>
+    <node id="org:Softbank">
+      <data key="d0">Softbank</data>
+      <data key="d1">organization</data>
+    </node>
+    <edge source="epoch_dc:d4bd7733fff8f158c9f4" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:0272cf6b9f38323118fd" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:f707ab4482d1e3cb22c1" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:56b731c22d1ead21e2f8" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:bea870b7dc1266456d72" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:024cd8309ce70f23483b" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:4f0d3869db2bf641b2e8" target="country:Malaysia" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:f77555b497f8ddd61692" target="country:Malaysia" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:8f6b83ea243a91e897e3" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:ac96d5cb30802a284fe8" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:6b9f00186b363ccbb12c" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:4266e9fdadd3c4320d41" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:f97c467bed68905daad3" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:368fd614e4746b71c68f" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:83fe006ae4224bba5706" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:e546a66c957288c74a92" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:2bafa839628560246bf2" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:18a07cadcef84bf81a74" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:10656b37698920566330" target="country:United Arab Emirates" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:40a4dc3cb80f10b749a3" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:425bb8bc2cbe9e496d12" target="country:Malaysia" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:f4704755e4f7e5d96966" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:a7bb87730f2608d0dbe3" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:6b830635f02e27a66ec4" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:20bb107831bdcfbe6e1e" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:1bd3b20da6e852e44926" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:a928ffe6d42e4eda6bcf" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:12669ea3c5d6b715d02e" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:4be183cf44d89fe579e4" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:5266a66283bfd837dbda" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:8656e9fee905c9b888da" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:e7ca6171124f1f69ac55" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:3216305462c8f258f968" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:77b68a1a53adb707bb0b" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:96f89ee8a2251e346b72" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:daecc6d7779129abe98f" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:5d0b4bf8f62ae660142f" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:fe843053737bc1165393" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:dbc6b4235095442bafe3" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:beae964137925514cc90" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:5b79a85854ad6478eed9" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:c7448cf811da223acee6" target="country:Malaysia" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:d3340535dee89914dd61" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:9cc3ee76a6b6bf22944d" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:2f580c287b7596759b56" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:515d6b841006abbe3768" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:6f95624e49f0cc1844d9" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:94dbe8948195b5429d4c" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:2fb6117e6f1c445c0783" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:865bfff1c3706fdddcd4" target="country:United Kingdom" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:3075360618dc4aa99019" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:fc2dfaa647e391d65969" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:ffca7cde27bc8f50a826" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:a8887506cf41ada56f71" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:d3805276c65dd7d4d43e" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:d7fb44576747b0fdffe5" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:8d86f0e6c9108698885f" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:93a6f5af24f58e6ace43" target="country:Indonesia" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:340ff1ca9acede0e42be" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:083981c2ef7fbc80bd99" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:4be283a117b02a1056e3" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:9b34ae9b322ad4ebbf29" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:758cca2297ba8ce2107e" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:d1f116b0f4fc4d63fdb0" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:33067ce31ae906a3c99d" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:4b14fcd573612fc4e5d1" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:d1b68e6aeb79f0211cf7" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:a29900e4a5fd1f08fe06" target="country:Norway" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:9ba2ef82f42745ea5fd3" target="country:Finland" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:1ccd94eacbe4b4b39bdb" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:57798f8cdd90f64d4695" target="country:Australia" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:03b972ec9ca046523eb4" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:2d5745fcf9bbcef7db88" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:69b68942f5571208eb84" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:0be2edb886fddb8703d5" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:5bd145a487c97f6bf5fb" target="country:France" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:78e8b1681c14f84d10c8" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:7ac8b712ec76412b4e1b" target="country:China" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:47ebdf4c8d0fe4481538" target="country:Portugal" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:f30f22947c09bc416c25" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:01d625778d4e6157254b" target="country:Iceland" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:2b2b39bd088d20d26d0c" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:3786327a89fbf3bb5723" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:42c4f85d08d864e81ad0" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:581607d055200292835d" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:641072dcd54abe282c4d" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:429ea379c5bc78756b64" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:a52b4d1688c7bd978229" target="country:Sweden" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:e107f49b0e97fd319423" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:3973048b9585273ab558" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:3880f5dfbe7aedb0925d" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:4b7675e720a72c2913ef" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:69c792d33e6c9a9e4a5d" target="country:Norway" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:0d2953ed58305a265217" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:5227b4059ab0b6dc0dd2" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:a35e342efe0b7689feb2" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:b76a986a0930cfb5d379" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:6239e77e00b104e42a63" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:8d4b67e047a689dfd69f" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:2b9d162684a4a18a8083" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="epoch_dc:088602e0527dd996d636" target="country:United States of America" id="0">
+      <data key="d3">located_in</data>
+    </edge>
+    <edge source="org:SpaceXAI" target="epoch_dc:d4bd7733fff8f158c9f4" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:SpaceXAI" target="epoch_dc:d4bd7733fff8f158c9f4" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:SpaceXAI" target="epoch_dc:e546a66c957288c74a92" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:SpaceXAI" target="epoch_dc:f30f22947c09bc416c25" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:SpaceXAI" target="epoch_dc:f30f22947c09bc416c25" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:d4bd7733fff8f158c9f4" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:f707ab4482d1e3cb22c1" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:f97c467bed68905daad3" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:e546a66c957288c74a92" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:a7bb87730f2608d0dbe3" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:fe843053737bc1165393" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:340ff1ca9acede0e42be" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:2b2b39bd088d20d26d0c" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:3786327a89fbf3bb5723" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Anthropic" target="epoch_dc:42c4f85d08d864e81ad0" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Cursor" target="epoch_dc:d4bd7733fff8f158c9f4" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Reflection" target="epoch_dc:d4bd7733fff8f158c9f4" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Oracle" target="epoch_dc:0272cf6b9f38323118fd" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Oracle" target="epoch_dc:93a6f5af24f58e6ace43" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Oracle" target="epoch_dc:5227b4059ab0b6dc0dd2" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Oracle" target="epoch_dc:b76a986a0930cfb5d379" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Oracle" target="epoch_dc:6239e77e00b104e42a63" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Oracle" target="epoch_dc:8d4b67e047a689dfd69f" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:0272cf6b9f38323118fd" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:bea870b7dc1266456d72" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:8f6b83ea243a91e897e3" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:18a07cadcef84bf81a74" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:10656b37698920566330" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:20bb107831bdcfbe6e1e" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:beae964137925514cc90" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:5b79a85854ad6478eed9" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:d3805276c65dd7d4d43e" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:8d86f0e6c9108698885f" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:4be283a117b02a1056e3" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:a29900e4a5fd1f08fe06" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:78e8b1681c14f84d10c8" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:581607d055200292835d" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:641072dcd54abe282c4d" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:0d2953ed58305a265217" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:5227b4059ab0b6dc0dd2" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:a35e342efe0b7689feb2" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:b76a986a0930cfb5d379" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:6239e77e00b104e42a63" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:OpenAI" target="epoch_dc:8d4b67e047a689dfd69f" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Amazon" target="epoch_dc:f707ab4482d1e3cb22c1" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Amazon" target="epoch_dc:a7bb87730f2608d0dbe3" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Amazon" target="epoch_dc:4be183cf44d89fe579e4" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Amazon" target="epoch_dc:fe843053737bc1165393" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Amazon" target="epoch_dc:340ff1ca9acede0e42be" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:56b731c22d1ead21e2f8" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:56b731c22d1ead21e2f8" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:f4704755e4f7e5d96966" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:f4704755e4f7e5d96966" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:1bd3b20da6e852e44926" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:1bd3b20da6e852e44926" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:12669ea3c5d6b715d02e" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:12669ea3c5d6b715d02e" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:96f89ee8a2251e346b72" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:96f89ee8a2251e346b72" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:daecc6d7779129abe98f" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:daecc6d7779129abe98f" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:5d0b4bf8f62ae660142f" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:5d0b4bf8f62ae660142f" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:dbc6b4235095442bafe3" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:dbc6b4235095442bafe3" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:d3340535dee89914dd61" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:d3340535dee89914dd61" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:9cc3ee76a6b6bf22944d" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:9cc3ee76a6b6bf22944d" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:6f95624e49f0cc1844d9" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:6f95624e49f0cc1844d9" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:2fb6117e6f1c445c0783" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:2fb6117e6f1c445c0783" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:a8887506cf41ada56f71" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:a8887506cf41ada56f71" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:d7fb44576747b0fdffe5" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:d7fb44576747b0fdffe5" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:3880f5dfbe7aedb0925d" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:3880f5dfbe7aedb0925d" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:4b7675e720a72c2913ef" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:4b7675e720a72c2913ef" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:2b9d162684a4a18a8083" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:2b9d162684a4a18a8083" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:088602e0527dd996d636" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Meta" target="epoch_dc:088602e0527dd996d636" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:bea870b7dc1266456d72" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:bea870b7dc1266456d72" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:8f6b83ea243a91e897e3" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:8f6b83ea243a91e897e3" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:20bb107831bdcfbe6e1e" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:20bb107831bdcfbe6e1e" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:5b79a85854ad6478eed9" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:d1f116b0f4fc4d63fdb0" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:4b14fcd573612fc4e5d1" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:9ba2ef82f42745ea5fd3" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:2d5745fcf9bbcef7db88" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:47ebdf4c8d0fe4481538" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:429ea379c5bc78756b64" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:429ea379c5bc78756b64" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Microsoft" target="epoch_dc:69c792d33e6c9a9e4a5d" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:024cd8309ce70f23483b" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:ac96d5cb30802a284fe8" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:6b9f00186b363ccbb12c" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:4266e9fdadd3c4320d41" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:368fd614e4746b71c68f" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:83fe006ae4224bba5706" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:2bafa839628560246bf2" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:6b830635f02e27a66ec4" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">unknown</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:a928ffe6d42e4eda6bcf" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:5266a66283bfd837dbda" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:8656e9fee905c9b888da" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:3216305462c8f258f968" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:2f580c287b7596759b56" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:515d6b841006abbe3768" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:94dbe8948195b5429d4c" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:865bfff1c3706fdddcd4" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:3075360618dc4aa99019" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:ffca7cde27bc8f50a826" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:e107f49b0e97fd319423" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google" target="epoch_dc:3973048b9585273ab558" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:024cd8309ce70f23483b" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:ac96d5cb30802a284fe8" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:6b9f00186b363ccbb12c" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:4266e9fdadd3c4320d41" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:2bafa839628560246bf2" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:6b830635f02e27a66ec4" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">unknown</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:5266a66283bfd837dbda" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:515d6b841006abbe3768" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:865bfff1c3706fdddcd4" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:ffca7cde27bc8f50a826" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:e107f49b0e97fd319423" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Google DeepMind" target="epoch_dc:3973048b9585273ab558" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:AI XPV Platform" target="epoch_dc:f97c467bed68905daad3" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:AI XPV Platform" target="epoch_dc:2b2b39bd088d20d26d0c" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:AI XPV Platform" target="epoch_dc:42c4f85d08d864e81ad0" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:18a07cadcef84bf81a74" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:beae964137925514cc90" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:d3805276c65dd7d4d43e" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:8d86f0e6c9108698885f" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:4be283a117b02a1056e3" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:a29900e4a5fd1f08fe06" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:78e8b1681c14f84d10c8" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:581607d055200292835d" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:CoreWeave" target="epoch_dc:641072dcd54abe282c4d" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:G42" target="epoch_dc:10656b37698920566330" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:G42" target="epoch_dc:9b34ae9b322ad4ebbf29" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:ByteDance" target="epoch_dc:425bb8bc2cbe9e496d12" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:ByteDance" target="epoch_dc:425bb8bc2cbe9e496d12" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:ByteDance" target="epoch_dc:fc2dfaa647e391d65969" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:ByteDance" target="epoch_dc:fc2dfaa647e391d65969" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Tencent" target="epoch_dc:93a6f5af24f58e6ace43" id="0">
+      <data key="d3">uses</data>
+      <data key="d4">speculative</data>
+    </edge>
+    <edge source="org:Huawei" target="epoch_dc:083981c2ef7fbc80bd99" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Huawei" target="epoch_dc:d1b68e6aeb79f0211cf7" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Core42" target="epoch_dc:9b34ae9b322ad4ebbf29" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:China Unicom" target="epoch_dc:758cca2297ba8ce2107e" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Nebius" target="epoch_dc:4b14fcd573612fc4e5d1" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Nebius" target="epoch_dc:9ba2ef82f42745ea5fd3" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Firmus" target="epoch_dc:57798f8cdd90f64d4695" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:China Mobile" target="epoch_dc:0be2edb886fddb8703d5" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Mistral AI" target="epoch_dc:5bd145a487c97f6bf5fb" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Mistral AI" target="epoch_dc:5bd145a487c97f6bf5fb" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Mistral AI" target="epoch_dc:a52b4d1688c7bd978229" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Mistral AI" target="epoch_dc:a52b4d1688c7bd978229" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Alibaba" target="epoch_dc:7ac8b712ec76412b4e1b" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Alibaba" target="epoch_dc:7ac8b712ec76412b4e1b" id="1">
+      <data key="d3">uses</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Nscale" target="epoch_dc:47ebdf4c8d0fe4481538" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Nscale" target="epoch_dc:01d625778d4e6157254b" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Nscale" target="epoch_dc:69c792d33e6c9a9e4a5d" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">likely</data>
+    </edge>
+    <edge source="org:Cipher Mining" target="epoch_dc:3786327a89fbf3bb5723" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Softbank" target="epoch_dc:0d2953ed58305a265217" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+    <edge source="org:Softbank" target="epoch_dc:a35e342efe0b7689feb2" id="0">
+      <data key="d3">owns</data>
+      <data key="d4">confident</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,172 @@
+asset_id,asset_name,organization,role,source_confidence,capacity_share,valid_from,valid_to,snapshot_id,country,current_h100e
+epoch_dc:d4bd7733fff8f158c9f4,Colossus 2,SpaceXAI,owner,confident,,,,20261214T185714973009Z,United States of America,1475492.6730672056
+epoch_dc:d4bd7733fff8f158c9f4,Colossus 2,Anthropic,user,confident,,,,20261214T185714973009Z,United States of America,1475492.6730672056
+epoch_dc:d4bd7733fff8f158c9f4,Colossus 2,Cursor,user,confident,,,,20261214T185714973009Z,United States of America,1475492.6730672056
+epoch_dc:d4bd7733fff8f158c9f4,Colossus 2,SpaceXAI,user,confident,,,,20261214T185714973009Z,United States of America,1475492.6730672056
+epoch_dc:d4bd7733fff8f158c9f4,Colossus 2,Reflection,user,confident,,,,20261214T185714973009Z,United States of America,1475492.6730672056
+epoch_dc:0272cf6b9f38323118fd,OpenAI Stargate Abilene,Oracle,owner,confident,,,,20261214T185714973009Z,United States of America,1018696.3112683172
+epoch_dc:0272cf6b9f38323118fd,OpenAI Stargate Abilene,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,1018696.3112683172
+epoch_dc:f707ab4482d1e3cb22c1,Anthropic-Amazon New Carlisle,Amazon,owner,confident,,,,20261214T185714973009Z,United States of America,818428.4992420415
+epoch_dc:f707ab4482d1e3cb22c1,Anthropic-Amazon New Carlisle,Anthropic,user,confident,,,,20261214T185714973009Z,United States of America,818428.4992420415
+epoch_dc:56b731c22d1ead21e2f8,Meta Prometheus,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,770145.528044467
+epoch_dc:56b731c22d1ead21e2f8,Meta Prometheus,Meta,user,confident,,,,20261214T185714973009Z,United States of America,770145.528044467
+epoch_dc:bea870b7dc1266456d72,Microsoft Fairwater Atlanta,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,768768.7220818596
+epoch_dc:bea870b7dc1266456d72,Microsoft Fairwater Atlanta,OpenAI,user,likely,,,,20261214T185714973009Z,United States of America,768768.7220818596
+epoch_dc:bea870b7dc1266456d72,Microsoft Fairwater Atlanta,Microsoft,user,likely,,,,20261214T185714973009Z,United States of America,768768.7220818596
+epoch_dc:024cd8309ce70f23483b,Google Pryor (North),Google,owner,confident,,,,20261214T185714973009Z,United States of America,636685.1945426983
+epoch_dc:024cd8309ce70f23483b,Google Pryor (North),Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,636685.1945426983
+epoch_dc:8f6b83ea243a91e897e3,Microsoft Fairwater Wisconsin,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,445679.63617988885
+epoch_dc:8f6b83ea243a91e897e3,Microsoft Fairwater Wisconsin,OpenAI,user,likely,,,,20261214T185714973009Z,United States of America,445679.63617988885
+epoch_dc:8f6b83ea243a91e897e3,Microsoft Fairwater Wisconsin,Microsoft,user,likely,,,,20261214T185714973009Z,United States of America,445679.63617988885
+epoch_dc:ac96d5cb30802a284fe8,Google Fort Wayne,Google,owner,confident,,,,20261214T185714973009Z,United States of America,383021.72814552806
+epoch_dc:ac96d5cb30802a284fe8,Google Fort Wayne,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,383021.72814552806
+epoch_dc:6b9f00186b363ccbb12c,Google Columbus,Google,owner,confident,,,,20261214T185714973009Z,United States of America,331985.85144012125
+epoch_dc:6b9f00186b363ccbb12c,Google Columbus,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,331985.85144012125
+epoch_dc:4266e9fdadd3c4320d41,Google New Albany,Google,owner,confident,,,,20261214T185714973009Z,United States of America,323900.9600808489
+epoch_dc:4266e9fdadd3c4320d41,Google New Albany,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,323900.9600808489
+epoch_dc:f97c467bed68905daad3,Anthropic Lake Mariner,AI XPV Platform,owner,confident,,,,20261214T185714973009Z,United States of America,292829.71197574533
+epoch_dc:f97c467bed68905daad3,Anthropic Lake Mariner,Anthropic,user,likely,,,,20261214T185714973009Z,United States of America,292829.71197574533
+epoch_dc:368fd614e4746b71c68f,Google Mesa,Google,owner,confident,,,,20261214T185714973009Z,United States of America,289540.17180394137
+epoch_dc:83fe006ae4224bba5706,Google Red Oak,Google,owner,confident,,,,20261214T185714973009Z,United States of America,279434.0576048509
+epoch_dc:e546a66c957288c74a92,Colossus 1,SpaceXAI,owner,confident,,,,20261214T185714973009Z,United States of America,275795.85649317835
+epoch_dc:e546a66c957288c74a92,Colossus 1,Anthropic,user,confident,,,,20261214T185714973009Z,United States of America,275795.85649317835
+epoch_dc:2bafa839628560246bf2,Google Council Bluffs (East),Google,owner,confident,,,,20261214T185714973009Z,United States of America,255684.68923698837
+epoch_dc:2bafa839628560246bf2,Google Council Bluffs (East),Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,255684.68923698837
+epoch_dc:18a07cadcef84bf81a74,CoreWeave Denton TX,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,252652.85497726125
+epoch_dc:18a07cadcef84bf81a74,CoreWeave Denton TX,OpenAI,user,likely,,,,20261214T185714973009Z,United States of America,252652.85497726125
+epoch_dc:10656b37698920566330,OpenAI Stargate UAE,G42,owner,likely,,,,20261214T185714973009Z,United Arab Emirates,252652.85497726125
+epoch_dc:10656b37698920566330,OpenAI Stargate UAE,OpenAI,user,confident,,,,20261214T185714973009Z,United Arab Emirates,252652.85497726125
+epoch_dc:425bb8bc2cbe9e496d12,Bridge Data Centres MY06,ByteDance,owner,likely,,,,20261214T185714973009Z,Malaysia,221051.54118241536
+epoch_dc:425bb8bc2cbe9e496d12,Bridge Data Centres MY06,ByteDance,user,likely,,,,20261214T185714973009Z,Malaysia,221051.54118241536
+epoch_dc:f4704755e4f7e5d96966,Meta Rosemount,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,215675.11520970188
+epoch_dc:f4704755e4f7e5d96966,Meta Rosemount,Meta,user,confident,,,,20261214T185714973009Z,United States of America,215675.11520970188
+epoch_dc:a7bb87730f2608d0dbe3,Amazon Madison Mega Site,Amazon,owner,confident,,,,20261214T185714973009Z,United States of America,214348.14354550533
+epoch_dc:a7bb87730f2608d0dbe3,Amazon Madison Mega Site,Anthropic,user,speculative,,,,20261214T185714973009Z,United States of America,214348.14354550533
+epoch_dc:6b830635f02e27a66ec4,Google Bristow,Google,owner,unknown,,,,20261214T185714973009Z,United States of America,209860.53562405257
+epoch_dc:6b830635f02e27a66ec4,Google Bristow,Google DeepMind,user,unknown,,,,20261214T185714973009Z,United States of America,209860.53562405257
+epoch_dc:20bb107831bdcfbe6e1e,Microsoft Goodyear,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,205154.11824153617
+epoch_dc:20bb107831bdcfbe6e1e,Microsoft Goodyear,OpenAI,user,likely,,,,20261214T185714973009Z,United States of America,205154.11824153617
+epoch_dc:20bb107831bdcfbe6e1e,Microsoft Goodyear,Microsoft,user,confident,,,,20261214T185714973009Z,United States of America,205154.11824153617
+epoch_dc:1bd3b20da6e852e44926,Meta Jeffersonville,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,203132.89540171804
+epoch_dc:1bd3b20da6e852e44926,Meta Jeffersonville,Meta,user,confident,,,,20261214T185714973009Z,United States of America,203132.89540171804
+epoch_dc:a928ffe6d42e4eda6bcf,Google Kansas City East,Google,owner,confident,,,,20261214T185714973009Z,United States of America,202627.5896917635
+epoch_dc:12669ea3c5d6b715d02e,Meta Temple,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,202472.98777125112
+epoch_dc:12669ea3c5d6b715d02e,Meta Temple,Meta,user,confident,,,,20261214T185714973009Z,United States of America,202472.98777125112
+epoch_dc:4be183cf44d89fe579e4,AWS New Albany,Amazon,owner,confident,,,,20261214T185714973009Z,United States of America,201111.67256189996
+epoch_dc:5266a66283bfd837dbda,Google Omaha,Google,owner,confident,,,,20261214T185714973009Z,United States of America,198585.14401212733
+epoch_dc:5266a66283bfd837dbda,Google Omaha,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,198585.14401212733
+epoch_dc:8656e9fee905c9b888da,Google Lincoln,Google,owner,confident,,,,20261214T185714973009Z,United States of America,197574.53259221828
+epoch_dc:3216305462c8f258f968,Google The Dalles,Google,owner,confident,,,,20261214T185714973009Z,United States of America,175341.0813542193
+epoch_dc:96f89ee8a2251e346b72,Meta Montgomery,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,174517.43304699342
+epoch_dc:96f89ee8a2251e346b72,Meta Montgomery,Meta,user,confident,,,,20261214T185714973009Z,United States of America,174517.43304699342
+epoch_dc:daecc6d7779129abe98f,Meta Kuna,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,173247.67205659422
+epoch_dc:daecc6d7779129abe98f,Meta Kuna,Meta,user,confident,,,,20261214T185714973009Z,United States of America,173247.67205659422
+epoch_dc:5d0b4bf8f62ae660142f,Meta Cheyenne,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,172814.5528044467
+epoch_dc:5d0b4bf8f62ae660142f,Meta Cheyenne,Meta,user,confident,,,,20261214T185714973009Z,United States of America,172814.5528044467
+epoch_dc:fe843053737bc1165393,Amazon Ridgeland,Amazon,owner,confident,,,,20261214T185714973009Z,United States of America,171298.6356745831
+epoch_dc:fe843053737bc1165393,Amazon Ridgeland,Anthropic,user,speculative,,,,20261214T185714973009Z,United States of America,171298.6356745831
+epoch_dc:dbc6b4235095442bafe3,Meta Huntsville,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,166760.9903991915
+epoch_dc:dbc6b4235095442bafe3,Meta Huntsville,Meta,user,confident,,,,20261214T185714973009Z,United States of America,166760.9903991915
+epoch_dc:beae964137925514cc90,Coreweave Helios,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,159551.768236855
+epoch_dc:beae964137925514cc90,Coreweave Helios,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,159551.768236855
+epoch_dc:5b79a85854ad6478eed9,Microsoft Project Osmium,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,155634.15866599293
+epoch_dc:5b79a85854ad6478eed9,Microsoft Project Osmium,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,155634.15866599293
+epoch_dc:d3340535dee89914dd61,Meta Eagle Mountain,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,151354.21930267813
+epoch_dc:d3340535dee89914dd61,Meta Eagle Mountain,Meta,user,confident,,,,20261214T185714973009Z,United States of America,151354.21930267813
+epoch_dc:9cc3ee76a6b6bf22944d,Meta Aiken,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,147043.96159676605
+epoch_dc:9cc3ee76a6b6bf22944d,Meta Aiken,Meta,user,confident,,,,20261214T185714973009Z,United States of America,147043.96159676605
+epoch_dc:2f580c287b7596759b56,Google Midlothian,Google,owner,confident,,,,20261214T185714973009Z,United States of America,143581.1015664477
+epoch_dc:515d6b841006abbe3768,Google Storey County,Google,owner,confident,,,,20261214T185714973009Z,United States of America,133906.01313794847
+epoch_dc:515d6b841006abbe3768,Google Storey County,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,133906.01313794847
+epoch_dc:6f95624e49f0cc1844d9,Meta Los Lunas,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,133906.01313794847
+epoch_dc:6f95624e49f0cc1844d9,Meta Los Lunas,Meta,user,confident,,,,20261214T185714973009Z,United States of America,133906.01313794847
+epoch_dc:94dbe8948195b5429d4c,Google Lancaster,Google,owner,confident,,,,20261214T185714973009Z,United States of America,130368.8731682668
+epoch_dc:2fb6117e6f1c445c0783,Meta-QTS Hillsboro 2,Meta,owner,likely,,,,20261214T185714973009Z,United States of America,123839.0
+epoch_dc:2fb6117e6f1c445c0783,Meta-QTS Hillsboro 2,Meta,user,likely,,,,20261214T185714973009Z,United States of America,123839.0
+epoch_dc:865bfff1c3706fdddcd4,Google Waltham Cross,Google,owner,confident,,,,20261214T185714973009Z,United Kingdom,123799.898938858
+epoch_dc:865bfff1c3706fdddcd4,Google Waltham Cross,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United Kingdom,123799.898938858
+epoch_dc:3075360618dc4aa99019,Google Arcola,Google,owner,confident,,,,20261214T185714973009Z,United States of America,108135.4219302678
+epoch_dc:fc2dfaa647e391d65969,VNET Bayin Ulanqab,ByteDance,owner,speculative,,,,20261214T185714973009Z,China,107630.11622031328
+epoch_dc:fc2dfaa647e391d65969,VNET Bayin Ulanqab,ByteDance,user,speculative,,,,20261214T185714973009Z,China,107630.11622031328
+epoch_dc:ffca7cde27bc8f50a826,Google Papillion,Google,owner,confident,,,,20261214T185714973009Z,United States of America,100555.83628094998
+epoch_dc:ffca7cde27bc8f50a826,Google Papillion,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,100555.83628094998
+epoch_dc:a8887506cf41ada56f71,Meta Gallatin,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,99545.22486104092
+epoch_dc:a8887506cf41ada56f71,Meta Gallatin,Meta,user,confident,,,,20261214T185714973009Z,United States of America,99545.22486104092
+epoch_dc:d3805276c65dd7d4d43e,CoreWeave Ellendale ND,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,93481.55634158666
+epoch_dc:d3805276c65dd7d4d43e,CoreWeave Ellendale ND,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,93481.55634158666
+epoch_dc:d7fb44576747b0fdffe5,Meta Sarpy,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,91965.63921172309
+epoch_dc:d7fb44576747b0fdffe5,Meta Sarpy,Meta,user,confident,,,,20261214T185714973009Z,United States of America,91965.63921172309
+epoch_dc:8d86f0e6c9108698885f,CoreWeave Chester VA,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,88428.49924204143
+epoch_dc:8d86f0e6c9108698885f,CoreWeave Chester VA,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,88428.49924204143
+epoch_dc:93a6f5af24f58e6ace43,Oracle Batam,Oracle,owner,likely,,,,20261214T185714973009Z,Indonesia,84386.05356240526
+epoch_dc:93a6f5af24f58e6ace43,Oracle Batam,Tencent,user,speculative,,,,20261214T185714973009Z,Indonesia,84386.05356240526
+epoch_dc:340ff1ca9acede0e42be,AWS Berwick,Amazon,owner,confident,,,,20261214T185714973009Z,United States of America,81354.21930267812
+epoch_dc:340ff1ca9acede0e42be,AWS Berwick,Anthropic,user,speculative,,,,20261214T185714973009Z,United States of America,81354.21930267812
+epoch_dc:083981c2ef7fbc80bd99,Huawei Horinger,Huawei,owner,confident,,,,20261214T185714973009Z,China,81043.96159676605
+epoch_dc:4be283a117b02a1056e3,CoreWeave Marble NC,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,78827.6907529055
+epoch_dc:4be283a117b02a1056e3,CoreWeave Marble NC,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,78827.6907529055
+epoch_dc:9b34ae9b322ad4ebbf29,Core42 Lake Mariner,Core42,owner,confident,,,,20261214T185714973009Z,United States of America,71753.4108135422
+epoch_dc:9b34ae9b322ad4ebbf29,Core42 Lake Mariner,G42,user,likely,,,,20261214T185714973009Z,United States of America,71753.4108135422
+epoch_dc:758cca2297ba8ce2107e,China Unicom Hohhot,China Unicom,owner,confident,,,,20261214T185714973009Z,China,70976.84133400707
+epoch_dc:d1f116b0f4fc4d63fdb0,Microsoft SAT40,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,64679.13087417888
+epoch_dc:4b14fcd573612fc4e5d1,Microsoft-Nebius New Jersey,Nebius,owner,confident,,,,20261214T185714973009Z,United States of America,56846.89236988378
+epoch_dc:4b14fcd573612fc4e5d1,Microsoft-Nebius New Jersey,Microsoft,user,likely,,,,20261214T185714973009Z,United States of America,56846.89236988378
+epoch_dc:d1b68e6aeb79f0211cf7,Huawei Wuhu,Huawei,owner,confident,,,,20261214T185714973009Z,China,52830.72258716523
+epoch_dc:a29900e4a5fd1f08fe06,CoreWeave Norway,CoreWeave,owner,confident,,,,20261214T185714973009Z,Norway,50773.11773623042
+epoch_dc:a29900e4a5fd1f08fe06,CoreWeave Norway,OpenAI,user,speculative,,,,20261214T185714973009Z,Norway,50773.11773623042
+epoch_dc:9ba2ef82f42745ea5fd3,Nebius Mantsala,Nebius,owner,confident,,,,20261214T185714973009Z,Finland,48527.92066700354
+epoch_dc:9ba2ef82f42745ea5fd3,Nebius Mantsala,Microsoft,user,speculative,,,,20261214T185714973009Z,Finland,48527.92066700354
+epoch_dc:57798f8cdd90f64d4695,Southgate Melbourne,Firmus,owner,confident,,,,20261214T185714973009Z,Australia,46488.12531581607
+epoch_dc:2d5745fcf9bbcef7db88,Microsoft SAT14,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,45174.33046993431
+epoch_dc:0be2edb886fddb8703d5,China Mobile Horinger,China Mobile,owner,confident,,,,20261214T185714973009Z,China,34916.6245578575
+epoch_dc:5bd145a487c97f6bf5fb,Mistral Bruyères-le-Châtel,Mistral AI,owner,likely,,,,20261214T185714973009Z,France,34866.09398686205
+epoch_dc:5bd145a487c97f6bf5fb,Mistral Bruyères-le-Châtel,Mistral AI,user,confident,,,,20261214T185714973009Z,France,34866.09398686205
+epoch_dc:78e8b1681c14f84d10c8,CoreWeave Dalton 1 & 2,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,32238.504295098533
+epoch_dc:78e8b1681c14f84d10c8,CoreWeave Dalton 1 & 2,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,32238.504295098533
+epoch_dc:7ac8b712ec76412b4e1b,Alibaba Zhangbei,Alibaba,owner,confident,,,,20261214T185714973009Z,China,31884.79029813037
+epoch_dc:7ac8b712ec76412b4e1b,Alibaba Zhangbei,Alibaba,user,likely,,,,20261214T185714973009Z,China,31884.79029813037
+epoch_dc:47ebdf4c8d0fe4481538,Start Campus Sines Data Campus,Nscale,owner,confident,,,,20261214T185714973009Z,Portugal,31834.259727134915
+epoch_dc:47ebdf4c8d0fe4481538,Start Campus Sines Data Campus,Microsoft,user,confident,,,,20261214T185714973009Z,Portugal,31834.259727134915
+epoch_dc:f30f22947c09bc416c25,xAI QTS Atlanta,SpaceXAI,owner,confident,,,,20261214T185714973009Z,United States of America,11470.43961596766
+epoch_dc:f30f22947c09bc416c25,xAI QTS Atlanta,SpaceXAI,user,confident,,,,20261214T185714973009Z,United States of America,11470.43961596766
+epoch_dc:01d625778d4e6157254b,Nscale Keflavik,Nscale,owner,confident,,,,20261214T185714973009Z,Iceland,5821.121778676099
+epoch_dc:2b2b39bd088d20d26d0c,Anthropic Abernathy,AI XPV Platform,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:2b2b39bd088d20d26d0c,Anthropic Abernathy,Anthropic,user,likely,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:3786327a89fbf3bb5723,Anthropic Barber Lake,Cipher Mining,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:3786327a89fbf3bb5723,Anthropic Barber Lake,Anthropic,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:42c4f85d08d864e81ad0,Anthropic River Bend,AI XPV Platform,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:42c4f85d08d864e81ad0,Anthropic River Bend,Anthropic,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:581607d055200292835d,CoreWeave Lancaster Greenfield site,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:581607d055200292835d,CoreWeave Lancaster Greenfield site,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:641072dcd54abe282c4d,CoreWeave Muskogee OK,CoreWeave,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:641072dcd54abe282c4d,CoreWeave Muskogee OK,OpenAI,user,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:429ea379c5bc78756b64,Crusoe Abilene Expansion,Microsoft,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:429ea379c5bc78756b64,Crusoe Abilene Expansion,Microsoft,user,likely,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:a52b4d1688c7bd978229,EcoDataCenter 2,Mistral AI,owner,confident,,,,20261214T185714973009Z,Sweden,0.0
+epoch_dc:a52b4d1688c7bd978229,EcoDataCenter 2,Mistral AI,user,confident,,,,20261214T185714973009Z,Sweden,0.0
+epoch_dc:e107f49b0e97fd319423,Goodnight,Google,owner,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:e107f49b0e97fd319423,Goodnight,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:3973048b9585273ab558,Google Cedar Rapids,Google,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:3973048b9585273ab558,Google Cedar Rapids,Google DeepMind,user,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:3880f5dfbe7aedb0925d,Meta Bowling Green,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:3880f5dfbe7aedb0925d,Meta Bowling Green,Meta,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:4b7675e720a72c2913ef,Meta Hyperion,Meta,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:4b7675e720a72c2913ef,Meta Hyperion,Meta,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:69c792d33e6c9a9e4a5d,Microsoft Narvik Norway,Nscale,owner,likely,,,,20261214T185714973009Z,Norway,0.0
+epoch_dc:69c792d33e6c9a9e4a5d,Microsoft Narvik Norway,Microsoft,user,likely,,,,20261214T185714973009Z,Norway,0.0
+epoch_dc:0d2953ed58305a265217,OpenAI Stargate Lordstown,Softbank,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:0d2953ed58305a265217,OpenAI Stargate Lordstown,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:5227b4059ab0b6dc0dd2,OpenAI Stargate Michigan,Oracle,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:5227b4059ab0b6dc0dd2,OpenAI Stargate Michigan,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:a35e342efe0b7689feb2,OpenAI Stargate Milam,Softbank,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:a35e342efe0b7689feb2,OpenAI Stargate Milam,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:b76a986a0930cfb5d379,OpenAI Stargate New Mexico,Oracle,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:b76a986a0930cfb5d379,OpenAI Stargate New Mexico,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:6239e77e00b104e42a63,OpenAI Stargate Shackelford,Oracle,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:6239e77e00b104e42a63,OpenAI Stargate Shackelford,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:8d4b67e047a689dfd69f,OpenAI Stargate Wisconsin,Oracle,owner,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:8d4b67e047a689dfd69f,OpenAI Stargate Wisconsin,OpenAI,user,confident,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:2b9d162684a4a18a8083,QTS Cedar Rapids,Meta,owner,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:2b9d162684a4a18a8083,QTS Cedar Rapids,Meta,user,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:088602e0527dd996d636,QTS Eagle Mountain,Meta,owner,speculative,,,,20261214T185714973009Z,United States of America,0.0
+epoch_dc:088602e0527dd996d636,QTS Eagle Mountain,Meta,user,speculative,,,,20261214T185714973009Z,United States of America,0.0
