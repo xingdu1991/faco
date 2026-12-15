@@ -1,4 +1,5 @@
 import pandas as pd
+from data_validation import nonnegative_numeric
 import networkx as nx
 import streamlit as st
 import streamlit.components.v1 as components
@@ -27,7 +28,9 @@ def render_graph():
     asset_lookup = assets.set_index('asset_id').to_dict(orient='index')
     lifecycle_lookup = lifecycle.set_index('asset_id').to_dict(orient='index')
     history['valid_time'] = pd.to_datetime(history['valid_time'], errors='coerce')
-    history['h100e'] = pd.to_numeric(history['h100e'], errors='coerce')
+    for frame, columns in [(assets, ["current_h100e", "current_power_mw"]), (lifecycle, ["first_projected_h100e", "last_projected_h100e", "first_projected_power_mw"]), (history, ["h100e", "power_mw"])]:
+        for col in columns:
+            frame[col] = nonnegative_numeric(frame[col], field=col)
 
     SCENARIOS = {'Strict': ['confident'], 'Moderate': ['confident', 'likely'], 'Inclusive': ['confident', 'likely', 'speculative', 'unknown']}
     COLORS = {'organization': '#6495ED', 'data_center': '#36B39A', 'jurisdiction': '#A78BFA'}
@@ -111,7 +114,7 @@ def render_graph():
         if u in visible and v in visible and (d['relationship'] in roles or (show_countries and d['relationship'] == 'located_in')):
             H.add_edge(u, v, key=key, **d)
 
-    capacity = pd.to_numeric(pd.Series([asset_lookup.get(n, {}).get('current_h100e') for n in sites], dtype='object'), errors='coerce').sum(min_count=1)
+    capacity = nonnegative_numeric(pd.Series([asset_lookup.get(n, {}).get('current_h100e') for n in sites], dtype='object'), field='associated capacity').sum(min_count=1)
     a, b, c, d = st.columns(4)
     a.metric('Associated Sites', len(sites))
     b.metric('Current Associated H100e', number(capacity))
