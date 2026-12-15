@@ -30,7 +30,7 @@ def numeric(df, col):
     return df
 
 st.sidebar.title('🌐 FACO')
-st.sidebar.caption('v0.6.5 | Public Research Preview')
+st.sidebar.caption('v0.8.0-rc.1 | Public Research Preview')
 page = st.sidebar.radio('Navigation', ['Global Overview', 'Frontier Lab Intelligence', 'Infrastructure Growth', 'Knowledge Graph', 'Compute Forecast', 'Training Compute', 'Asset Resolution', 'Evidence Explorer', 'About & Methodology'])
 SCENARIOS = {'Strict':['confident'], 'Moderate':['confident','likely'], 'Inclusive':['confident','likely','speculative','unknown']}
 KEYS = {'Strict':'confident_only','Moderate':'confident_and_likely','Inclusive':'all_reported'}
@@ -148,7 +148,7 @@ elif page == 'Evidence Explorer':
 elif page == 'About & Methodology':
     st.title('About FACO')
     st.markdown("""
-    Frontier AI Compute Observatory — Public Research Preview v0.6.5.
+    Frontier AI Compute Observatory — Public Research Preview v0.8.0-rc.1.
 
     **Data:** Epoch AI data center, GPU cluster and AI model datasets, transformed into a fixed snapshot. See https://epoch.ai/ for source information.
 
@@ -160,7 +160,9 @@ elif page == 'About & Methodology':
 
     **Coverage:** Country totals describe this dataset, not a global census. Legacy cluster and site capacities are not added together.
 
-    **Verification:** Independent corroboration and treaty compliance are outside the current release.
+    **Provenance:** The Evidence Explorer registers the current local analytical snapshot and queries stable relationship claims in SQLite. Legacy confidence is not independent verification. Historical evidence and assessments are not hosted.
+
+    **Verification:** Independent corroboration and treaty compliance are outside the current release. Data redistribution and attribution review remains open.
     """)
     assets = read('datacenter_assets.csv')
     st.write('Snapshot identifiers:', sorted(assets.snapshot_id.dropna().unique().tolist()))
