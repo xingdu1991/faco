@@ -79,26 +79,28 @@ elif page == 'Infrastructure Growth':
     history['valid_time'] = pd.to_datetime(history.valid_time, errors='coerce')
     country = st.selectbox('Country', ['All'] + sorted(assets.country.dropna().unique().tolist()))
     eligible = assets if country == 'All' else assets[assets.country == country]
-    names = st.multiselect('Data Centers', sorted(eligible.name.unique()), default=eligible.nlargest(5,'current_h100e').name.tolist())
+    labels = {row.asset_id: f"{row.name} — {row.country} [{row.asset_id}]" for row in eligible.itertuples()}
+    asset_ids = st.multiselect('Data Centers', sorted(labels, key=labels.get), default=eligible.nlargest(5,'current_h100e').asset_id.tolist(), format_func=labels.__getitem__)
     include = st.checkbox('Include source projections', value=True)
-    view = history[history.name.isin(names) & (history.valid_time >= pd.Timestamp('2022-01-01'))].copy()
+    view = history[history.asset_id.isin(asset_ids) & (history.valid_time >= pd.Timestamp('2022-01-01'))].copy()
     if not include:
         view = view[view.temporal_status == 'historical_dated']
     rows = [view]
-    for name in names:
-        past = view[(view.name == name) & (view.temporal_status == 'historical_dated') & view.h100e.notna()].sort_values('valid_time')
-        future = view[(view.name == name) & (view.temporal_status == 'future_dated')]
+    for asset_id in asset_ids:
+        past = view[(view.asset_id == asset_id) & (view.temporal_status == 'historical_dated') & view.h100e.notna()].sort_values('valid_time')
+        future = view[(view.asset_id == asset_id) & (view.temporal_status == 'future_dated')]
         if not past.empty and not future.empty:
             anchor = past.tail(1).copy()
             anchor['temporal_status'] = 'future_dated'
             anchor['construction_status'] = 'Historical anchor for projection line'
             rows.append(anchor)
     plot = pd.concat(rows).sort_values('valid_time')
-    fig = px.line(plot, x='valid_time', y='h100e', color='name', line_dash='temporal_status', line_dash_map={'historical_dated':'solid','future_dated':'dash'}, markers=True, hover_data=['construction_status'])
+    plot['site_label'] = plot.asset_id.map(labels)
+    fig = px.line(plot, x='valid_time', y='h100e', color='site_label', line_group='asset_id', line_dash='temporal_status', line_dash_map={'historical_dated':'solid','future_dated':'dash'}, markers=True, hover_data=['construction_status'])
     fig.update_traces(line_shape='hv', connectgaps=False)
     st.plotly_chart(fig, use_container_width=True)
     st.info('Historical-dated estimates are not independently verified. Dashed lines show source projections; steps carry the last reported value between events.')
-    st.dataframe(view[['name','valid_time','h100e','temporal_status','construction_status']].sort_values('valid_time'), hide_index=True, use_container_width=True)
+    st.dataframe(view[['asset_id','name','valid_time','h100e','temporal_status','construction_status']].sort_values('valid_time'), hide_index=True, use_container_width=True)
 
 elif page == 'Compute Forecast':
     from forecast_dashboard import render_forecast
