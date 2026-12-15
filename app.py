@@ -143,7 +143,7 @@ elif page == 'Knowledge Graph':
 
 elif page == 'Evidence Explorer':
     from evidence_explorer import render_evidence
-    render_evidence(read('datacenter_assets.csv'), read('datacenter_relationships.csv'))
+    render_evidence(ROOT / 'data')
 
 elif page == 'About & Methodology':
     st.title('About FACO')
