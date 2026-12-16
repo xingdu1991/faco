@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "upstream_refresh_audit_metadata",
+  "review_date": "2026-12-16",
+  "retrieved_utc": "2026-12-16T23:30:42Z",
+  "retrieval_time_note": "Approximate HTTP response time; requests completed within two seconds.",
+  "publication_status": "blocked_pending_licensing",
+  "baseline": {
+    "git_commit": "442d6554beb92ea6120881154c8a3829f5f618ba",
+    "asset_snapshot_id": "20261214T185714973009Z",
+    "data_center_retrieval_date": "2026-12-14",
+    "raw_archive_available": false,
+    "derived_asset_path": "data/datacenter_assets.csv",
+    "derived_asset_git_blob": "bab56ab2bf6d506e58d15720cf20851db05cbf93",
+    "derived_asset_sha256": "3d66eefe8bf8d0181b5e3d7f69b823b8176797e8fc23514a8a3e10a38eaf1dfd"
+  },
+  "downloads": [
+    {
+      "dataset": "ai_data_centers",
+      "variant": "centers",
+      "official_date": "2026-12-14",
+      "url": "https://epoch.ai/data/data_centers/data_centers.csv",
+      "sha256": "d57d894389882a56c96ec1ce126606299cca359ec4a7bbb0f09cf308f681b866",
+      "size_bytes": 75432,
+      "row_count": 101,
+      "http_etag": "031d605f6232534fb01ea25acab5053d",
+      "upstream_version": null,
+      "baseline_raw_sha256": null,
+      "raw_comparison_status": "unavailable"
+    },
+    {
+      "dataset": "ai_data_centers",
+      "variant": "timelines",
+      "official_date": "2026-12-14",
+      "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+      "sha256": "8012289e3400c6d78474b17deae756b5b6eb2fb461b01e5e2a777c2d2bbcb419",
+      "size_bytes": 216231,
+      "row_count": 625,
+      "http_etag": "82476f6ec40b03063ca853bf543cdcde",
+      "upstream_version": null,
+      "baseline_raw_sha256": null,
+      "raw_comparison_status": "unavailable"
+    },
+    {
+      "dataset": "ai_data_centers",
+      "variant": "chip_quantities",
+      "official_date": "2026-12-14",
+      "url": "https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv",
+      "sha256": "d91f3c07194dcc75753526fd820c71590cbf69e37e8efbe123d7e27332a73e22",
+      "size_bytes": 102360,
+      "row_count": 276,
+      "http_etag": "aa720426533cc6637cdfce92cf2c0ddd",
+      "upstream_version": null,
+      "baseline_raw_sha256": null,
+      "raw_comparison_status": "unavailable"
+    },
+    {
+      "dataset": "gpu_clusters",
+      "variant": "processed",
+      "official_date": "2026-12-16",
+      "url": "https://epoch.ai/data/gpu_clusters.csv",
+      "sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+      "size_bytes": 304311,
+      "row_count": 482,
+      "http_etag": "20be06bce4191da15e3d012780325922",
+      "upstream_version": null,
+      "baseline_raw_sha256": null,
+      "raw_comparison_status": "unavailable"
+    },
+    {
+      "dataset": "ai_models",
+      "variant": "all_models",
+      "official_date": "2026-12-11",
+      "url": "https://epoch.ai/data/all_ai_models.csv",
+      "sha256": "ce65b2aafdb0437786ba4748671948bf5f4b27ce1ecfb2118bc07c42c1f3931d",
+      "size_bytes": 6970950,
+      "row_count": 3738,
+      "http_etag": "0405823340c43df978598fb30267af04",
+      "upstream_version": null,
+      "baseline_raw_sha256": null,
+      "raw_comparison_status": "unavailable"
+    }
+  ],
+  "observations": [
+    {
+      "dataset": "ai_data_centers",
+      "official_page": "https://epoch.ai/data/ai-data-centers",
+      "changelog": "https://epoch.ai/data/ai-data-centers/updates",
+      "official_date": "2026-12-14",
+      "status": "verified_same_day_source_revision",
+      "classification": [
+        "source_revision",
+        "forecast_revision"
+      ],
+      "summary": "Meta Prometheus: publisher revised reported current estimates and projected estimates, not labeled buildout progress. The actual derived-to-upstream comparison corroborates the current compute and power revision; forecast and chip histories were not compared against original archived bytes.",
+      "projection_comparison": {
+        "matched_names": 101,
+        "baseline_only": 0,
+        "candidate_only": 0,
+        "current_compute_changed_known": 1,
+        "current_power_changed_known": 1,
+        "missing_transitions": 0,
+        "absolute_tolerance": "0.000001",
+        "identity_method": "exact unique names, not durable source IDs"
+      }
+    },
+    {
+      "dataset": "gpu_clusters",
+      "official_page": "https://epoch.ai/data/gpu-clusters-documentation/downloads",
+      "official_date": "2026-12-16",
+      "status": "newer_published_download_date_content_delta_unverified",
+      "classification": [
+        "unclassified"
+      ],
+      "summary": "Processed CSV has a newer official listing; prior monitoring reported Dec 15. Current bytes hashed, but neither original nor prior download bytes are available, so changed records are not established."
+    },
+    {
+      "dataset": "ai_models",
+      "official_page": "https://epoch.ai/data/ai-models",
+      "official_date": "2026-12-11",
+      "status": "no_newer_published_download_date",
+      "classification": [
+        "unclassified"
+      ],
+      "summary": "All and large-scale Dec 11, notable Dec 9, frontier Nov 16. Current all-model bytes hashed; exact baseline version and content equality cannot be verified."
+    }
+  ]
+}
