@@ -45,6 +45,7 @@ GitHub Actions runs the suite on pull requests and pushes to main. Review passin
 - [SQLite storage](provenance/STORE.md)
 - [Snapshot comparison reports](provenance/REPORT.md)
 - [Integration and archive limitations](provenance/INTEGRATION.md)
+- [December 16 Epoch AI refresh audit and staging checklist](provenance/EPOCH_REFRESH_2026-12-16.md)
 
 The Evidence Explorer reconstructs the current analytical snapshot in memory and queries stable relationship claims. It does not establish independent verification or host historical evidence. The SQLite CLI supports local persistent imports; the comparison CLI requires two authorized archived datasets and matching manifests.
 
