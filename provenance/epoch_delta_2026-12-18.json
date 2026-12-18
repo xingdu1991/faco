@@ -1,0 +1,68 @@
+{
+  "kind": "upstream_download_comparison",
+  "retrieved_utc": "2026-12-18T07:06:07Z",
+  "baseline": "provenance/epoch_refresh_2026-12-16.json",
+  "baseline_commit": "170bfb945542f0c28d752a03d1ac7eea7bef8157",
+  "downloads": [
+    {
+      "dataset": "ai_data_centers",
+      "variant": "centers",
+      "url": "https://epoch.ai/data/data_centers/data_centers.csv",
+      "listing_date": "2026-12-14",
+      "previous_sha256": "d57d894389882a56c96ec1ce126606299cca359ec4a7bbb0f09cf308f681b866",
+      "sha256": "d57d894389882a56c96ec1ce126606299cca359ec4a7bbb0f09cf308f681b866",
+      "size_bytes": 75432,
+      "previous_rows": 101,
+      "row_count": 101,
+      "status": "identical_bytes"
+    },
+    {
+      "dataset": "ai_data_centers",
+      "variant": "timelines",
+      "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+      "listing_date": "2026-12-14",
+      "previous_sha256": "8012289e3400c6d78474b17deae756b5b6eb2fb461b01e5e2a777c2d2bbcb419",
+      "sha256": "8012289e3400c6d78474b17deae756b5b6eb2fb461b01e5e2a777c2d2bbcb419",
+      "size_bytes": 216231,
+      "previous_rows": 625,
+      "row_count": 625,
+      "status": "identical_bytes"
+    },
+    {
+      "dataset": "ai_data_centers",
+      "variant": "chip_quantities",
+      "url": "https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv",
+      "listing_date": "2026-12-14",
+      "previous_sha256": "d91f3c07194dcc75753526fd820c71590cbf69e37e8efbe123d7e27332a73e22",
+      "sha256": "d91f3c07194dcc75753526fd820c71590cbf69e37e8efbe123d7e27332a73e22",
+      "size_bytes": 102360,
+      "previous_rows": 276,
+      "row_count": 276,
+      "status": "identical_bytes"
+    },
+    {
+      "dataset": "gpu_clusters",
+      "variant": "processed",
+      "url": "https://epoch.ai/data/gpu_clusters.csv",
+      "listing_date": "2026-12-18",
+      "previous_sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+      "sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+      "size_bytes": 304311,
+      "previous_rows": 482,
+      "row_count": 482,
+      "status": "identical_bytes"
+    },
+    {
+      "dataset": "ai_models",
+      "variant": "all_models",
+      "url": "https://epoch.ai/data/all_ai_models.csv",
+      "listing_date": "2026-12-18",
+      "previous_sha256": "ce65b2aafdb0437786ba4748671948bf5f4b27ce1ecfb2118bc07c42c1f3931d",
+      "sha256": "54006ee0fd5388143d820cf0c7118945c575104550e20638cca1043601606bea",
+      "size_bytes": 6977288,
+      "previous_rows": 3738,
+      "row_count": 3741,
+      "status": "net_row_count_changed"
+    }
+  ]
+}
