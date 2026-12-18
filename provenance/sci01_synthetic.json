@@ -1,0 +1,29 @@
+{
+  "unit": "H100e",
+  "freeze": "2026-01-01",
+  "model_revision": "synthetic-example-only",
+  "development_sites": ["training-site"],
+  "development_origins": ["training-data"],
+  "cases": [
+    {
+      "site_id": "fictional-a",
+      "grade": "G1",
+      "grade_reason": "Synthetic independent inventory audit",
+      "effective_date": "2026-02-01",
+      "cutoff": "2026-02-01",
+      "faco_available": "2026-02-01",
+      "epoch_available": "2026-01-31",
+      "reference_available": "2026-03-01",
+      "faco_origins": ["sensor-a"],
+      "epoch_origins": ["survey-a"],
+      "reference_origins": ["audit-a"],
+      "independence_reviewed": true,
+      "scope_matched": true,
+      "faco": 105,
+      "epoch": 90,
+      "reference": 100,
+      "interval90": [95, 115]
+    },
+    {"site_id": "fictional-b", "grade": "G4", "grade_reason": "Synthetic indirect estimate"}
+  ]
+}
