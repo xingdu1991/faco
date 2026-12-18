@@ -31,7 +31,8 @@
       "modules_per_node": 4,
       "modules": 39424,
       "grade_candidate": "G2",
-      "eligible": false
+      "eligible": false,
+      "publication_month": "2025-04"
     },
     {
       "id": "aurora-guide",
@@ -51,7 +52,7 @@
       "id": "eos-config",
       "system": "Eos",
       "source": "https://blogs.nvidia.com/blog/eos/",
-      "publication_date": null,
+      "publication_date": "2024-02-15",
       "effective_date": null,
       "origin": "NVIDIA",
       "model": "NVIDIA H100",
@@ -59,7 +60,8 @@
       "modules_per_node": 8,
       "modules": 4608,
       "grade_candidate": "G2",
-      "eligible": false
+      "eligible": false,
+      "publication_revision_date": "2024-02-19"
     }
   ]
 }
