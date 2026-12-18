@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "status": "candidate_only",
+  "metric": "installed accelerator modules",
+  "retrieved_date": "2026-12-18",
+  "records": [
+    {
+      "id": "frontier-launch",
+      "system": "Frontier",
+      "source": "https://www.olcf.ornl.gov/2022/08/17/ornl-celebrates-launch-of-frontier-the-worlds-fastest-supercomputer/",
+      "publication_date": "2022-08-17",
+      "effective_date": null,
+      "origin": "ORNL",
+      "model": "AMD MI250X",
+      "nodes": 9408,
+      "modules_per_node": 4,
+      "modules": 37632,
+      "grade_candidate": "G2",
+      "eligible": false
+    },
+    {
+      "id": "frontier-2024",
+      "system": "Frontier",
+      "source": "https://www.olcf.ornl.gov/wp-content/uploads/2024-OLCF-Operational-Assessment-Report.pdf",
+      "publication_date": null,
+      "report_period": "2024",
+      "effective_date": null,
+      "origin": "ORNL",
+      "model": "AMD MI250X",
+      "nodes": 9856,
+      "modules_per_node": 4,
+      "modules": 39424,
+      "grade_candidate": "G2",
+      "eligible": false
+    },
+    {
+      "id": "aurora-guide",
+      "system": "Aurora",
+      "source": "https://docs.alcf.anl.gov/aurora/",
+      "publication_date": null,
+      "effective_date": null,
+      "origin": "Argonne",
+      "model": "Intel Data Center GPU Max 1550",
+      "nodes": 10624,
+      "modules_per_node": 6,
+      "modules": 63744,
+      "grade_candidate": "G2",
+      "eligible": false
+    }
+  ]
+}
