@@ -34,6 +34,8 @@ def render_evidence(data_dir):
     except (ValueError, OSError) as exc:
         st.error(f"Cannot register analytical snapshot: {exc}")
         return
+    from capacity_evidence import load_reviews, site_panel
+    site_panel(asset, load_reviews(assets))
     st.caption("Current local analytical snapshot (not upstream verification):")
     st.code(sid)
     a, b = st.columns(2)

@@ -46,11 +46,13 @@ if page == 'Global Overview':
     c.metric('Countries', assets.country.nunique())
     d.metric('Reported Relationships', len(relations))
     st.caption('Source snapshot; not a global census or independently verified operational inventory.')
+    from capacity_evidence import coverage, load_reviews
+    assets = assets.assign(capacity_evidence=coverage(assets, load_reviews(assets)))
     country = assets.groupby('country', dropna=False).current_h100e.sum(min_count=1).reset_index()
     st.plotly_chart(px.choropleth(country, locations='country', locationmode='country names', color='current_h100e', hover_name='country', color_continuous_scale='Blues'), use_container_width=True)
     st.plotly_chart(px.bar(country.sort_values('current_h100e'), x='current_h100e', y='country', orientation='h'), use_container_width=True)
     st.subheader('Data Center Registry')
-    st.dataframe(assets[['name','country','owner_raw','users_raw','current_h100e','sources']], hide_index=True, use_container_width=True)
+    st.dataframe(assets[['name','country','owner_raw','users_raw','current_h100e','capacity_evidence','sources']], hide_index=True, use_container_width=True)
 
 elif page == 'Frontier Lab Intelligence':
     st.title('Frontier Lab Intelligence')

@@ -57,7 +57,7 @@ def assess(target, evidence, assets, aliases=()):
     for origin, values in groups.items():
         status = "inconsistent_origin" if len(values) > 1 else (
             "agrees" if expected in values else "differs")
-        results[origin] = {"status": status, "references": sorted(set.union(*values.values()))}
+        results[origin] = {"value": str(next(iter(values))) if len(values) == 1 else None, "status": status, "references": sorted(set.union(*values.values()))}
     return {"asset_id": site, "origins": results, "excluded": excluded,
             "agreeing_origins": sum(x["status"] == "agrees" for x in results.values())}
 
