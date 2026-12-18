@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from provenance.corroboration import assess
+from provenance.intervals import reconcile
 
 DIMENSIONS = ("authority", "directness", "independence", "freshness", "transparency")
 
@@ -31,6 +32,7 @@ def review(target, evidence, assets, aliases=()):
     else:
         state = "insufficient_comparable_evidence"
     return {"target": target, "evidence": rows, "profiles_target_first": profiles,
+            "interval_analysis": reconcile(target, rows, assets, aliases, comparison),
             "comparison": comparison, "state": state, "combined_estimate": None,
             "uncertainty_interval": None, "reason": "no_validated_error_model"}
 
