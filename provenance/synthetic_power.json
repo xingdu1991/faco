@@ -1,0 +1,10 @@
+{
+  "mode": "independent_triangular",
+  "assumptions": "Synthetic classroom example. Independent inputs, one homogeneous fleet, no measured site data.",
+  "inputs": {
+    "it_mw": [700, 800, 900],
+    "gpu_share": [0.60, 0.75, 0.85],
+    "watts_per_gpu": [650, 700, 750],
+    "h100e_per_gpu": [0.9, 1.0, 1.1]
+  }
+}
