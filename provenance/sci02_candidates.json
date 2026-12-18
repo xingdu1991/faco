@@ -46,6 +46,20 @@
       "modules": 63744,
       "grade_candidate": "G2",
       "eligible": false
+    },
+    {
+      "id": "eos-config",
+      "system": "Eos",
+      "source": "https://blogs.nvidia.com/blog/eos/",
+      "publication_date": null,
+      "effective_date": null,
+      "origin": "NVIDIA",
+      "model": "NVIDIA H100",
+      "nodes": 576,
+      "modules_per_node": 8,
+      "modules": 4608,
+      "grade_candidate": "G2",
+      "eligible": false
     }
   ]
 }
