@@ -1,0 +1,2 @@
+# Optional dependency for explicitly enabled live writes. Not installed for app or tests.
+boto3>=1.36.0,<2
