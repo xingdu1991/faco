@@ -21,3 +21,5 @@ Assign a single highest qualifying grade before inspecting errors. Document grad
 H1 uses equal site weights within each tier. Negative paired MAE difference favors FACO. Bias is estimate minus reference. H2 reports inclusive P5–P95 coverage and mean width on available intervals with their own denominator. Missing intervals remain missing. P50 is the FACO point estimate. Empty groups have undefined metrics. H3 conflict analysis is deferred. No pooled score, superiority claim or automatic calibration decision is produced.
 
 Before actual evaluation, preregister acceptable coverage, width, minimum independent sample size and paired uncertainty analysis accounting for shared operators and sources. Report sensitivity to label quality. If no eligible G1 reference exists, leave the primary question open. Never tune using the held-out outcomes.
+
+For empirical evaluations, use the required archive and lineage preflight in [SCI-02C](SCI02C.md). The low-level SCI-01 CLI alone is for synthetic arithmetic checks, not empirical certification.
