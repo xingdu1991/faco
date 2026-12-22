@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "upstream_download_and_derived_projection_comparison",
+  "review_date_pacific": "2026-12-21",
+  "retrieval_date_utc": "2026-12-22",
+  "baseline_audit": "provenance/epoch_delta_2026-12-18.json",
+  "repository_main_commit": "f3989acb21cd35399cba0efbf171576d3be7d1af",
+  "prior_raw_archive_available": false,
+  "publication_status": "blocked_pending_licensing_and_ingestion_recovery",
+  "repeated_downloads_matched": [
+    "centers",
+    "timelines",
+    "all_models"
+  ],
+  "downloads": [
+    {
+      "dataset": "ai_data_centers",
+      "variant": "centers",
+      "url": "https://epoch.ai/data/data_centers/data_centers.csv",
+      "listing_date": "2026-12-14",
+      "retrieved_utc": "2026-12-22T06:19:49.232906+00:00",
+      "previous_sha256": "d57d894389882a56c96ec1ce126606299cca359ec4a7bbb0f09cf308f681b866",
+      "sha256": "75eb5e980b1ddc2ec5c295db7dc8f7d099a7c021e989a12629670f67e9fb7589",
+      "size_bytes": 75433,
+      "previous_rows": 101,
+      "row_count": 101,
+      "field_count": 16,
+      "http_etag": "\"23802b008599dd898cb07f45232178be\"",
+      "status": "byte_change_same_row_count"
+    },
+    {
+      "dataset": "ai_data_centers",
+      "variant": "timelines",
+      "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+      "listing_date": "2026-12-14",
+      "retrieved_utc": "2026-12-22T06:19:49.495263+00:00",
+      "previous_sha256": "8012289e3400c6d78474b17deae756b5b6eb2fb461b01e5e2a777c2d2bbcb419",
+      "sha256": "2434e0fdeb92aac9fe3eae9a4be1540ca01a3bbdd51ad3bf6222b88fd5eb13f1",
+      "size_bytes": 216241,
+      "previous_rows": 625,
+      "row_count": 625,
+      "field_count": 14,
+      "http_etag": "\"9051368fe565d4ea1a1f876c706511bb\"",
+      "status": "byte_change_same_row_count"
+    },
+    {
+      "dataset": "ai_data_centers",
+      "variant": "chip_quantities",
+      "url": "https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv",
+      "listing_date": "2026-12-14",
+      "retrieved_utc": "2026-12-22T06:19:49.411088+00:00",
+      "previous_sha256": "d91f3c07194dcc75753526fd820c71590cbf69e37e8efbe123d7e27332a73e22",
+      "sha256": "d91f3c07194dcc75753526fd820c71590cbf69e37e8efbe123d7e27332a73e22",
+      "size_bytes": 102360,
+      "previous_rows": 276,
+      "row_count": 276,
+      "field_count": 11,
+      "http_etag": "\"aa720426533cc6637cdfce92cf2c0ddd\"",
+      "status": "identical_bytes"
+    },
+    {
+      "dataset": "gpu_clusters",
+      "variant": "processed",
+      "url": "https://epoch.ai/data/gpu_clusters.csv",
+      "listing_date": null,
+      "retrieved_utc": "2026-12-22T06:19:49.645981+00:00",
+      "previous_sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+      "sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+      "size_bytes": 304311,
+      "previous_rows": 482,
+      "row_count": 482,
+      "field_count": 57,
+      "http_etag": "\"20be06bce4191da15e3d012780325922\"",
+      "status": "identical_bytes"
+    },
+    {
+      "dataset": "ai_models",
+      "variant": "all_models",
+      "url": "https://epoch.ai/data/all_ai_models.csv",
+      "listing_date": "2026-12-21",
+      "retrieved_utc": "2026-12-22T06:19:06Z",
+      "previous_sha256": "54006ee0fd5388143d820cf0c7118945c575104550e20638cca1043601606bea",
+      "sha256": "74e3cb6811a6eba414b8396fa7484d393165ededc501133d47e759b591c77f81",
+      "size_bytes": 6979545,
+      "previous_rows": 3741,
+      "row_count": 3746,
+      "field_count": 58,
+      "http_etag": "\"af586c5b40cf4d3dc773a6c1880350a1\"",
+      "status": "net_row_count_changed"
+    },
+    {
+      "dataset": "ai_models",
+      "variant": "notable",
+      "url": "https://epoch.ai/data/notable_ai_models.csv",
+      "listing_date": "2026-12-21",
+      "retrieved_utc": "2026-12-22T06:19:49.559658+00:00",
+      "previous_sha256": null,
+      "sha256": "0f6f82dbd88f7d74f10cac2969fb4e8d0ab35d75939b7a3a57839ee0acb201d0",
+      "size_bytes": 2314854,
+      "previous_rows": null,
+      "row_count": 1119,
+      "field_count": 48,
+      "http_etag": "\"44b537d980e261583c537ec50836eb1e\"",
+      "status": "baseline_unavailable"
+    },
+    {
+      "dataset": "ai_models",
+      "variant": "frontier",
+      "url": "https://epoch.ai/data/frontier_ai_models.csv",
+      "listing_date": "2026-12-17",
+      "retrieved_utc": "2026-12-22T06:19:49.645644+00:00",
+      "previous_sha256": null,
+      "sha256": "03924719cb5d2620b12255a82bb9450cda5055491ff281345e02af6004189804",
+      "size_bytes": 374000,
+      "previous_rows": null,
+      "row_count": 138,
+      "field_count": 61,
+      "http_etag": "\"98524991fd4ddc8e38639ab63a1e7de4\"",
+      "status": "baseline_unavailable"
+    },
+    {
+      "dataset": "ai_models",
+      "variant": "large_scale",
+      "url": "https://epoch.ai/data/large_scale_ai_models.csv",
+      "listing_date": "2026-12-17",
+      "retrieved_utc": "2026-12-22T06:19:49.635769+00:00",
+      "previous_sha256": null,
+      "sha256": "8e046a6effa47bd9c74204a62807129e1ad0c025314f4201c36e84f8407570fc",
+      "size_bytes": 1123461,
+      "previous_rows": null,
+      "row_count": 542,
+      "field_count": 34,
+      "http_etag": "\"e86f3b5d9232fdabae9d110898609e33\"",
+      "status": "baseline_unavailable"
+    }
+  ],
+  "projection_comparisons": {
+    "centers": {
+      "comparison_kind": "derived_to_upstream_projection",
+      "before": {
+        "sha256": "3d66eefe8bf8d0181b5e3d7f69b823b8176797e8fc23514a8a3e10a38eaf1dfd",
+        "size_bytes": 83088,
+        "row_count": 101
+      },
+      "after": {
+        "sha256": "75eb5e980b1ddc2ec5c295db7dc8f7d099a7c021e989a12629670f67e9fb7589",
+        "size_bytes": 75433,
+        "row_count": 101
+      },
+      "matched_names": 101,
+      "baseline_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "current_h100e": {
+          "changed_known": 2,
+          "missing_transition": 0
+        },
+        "current_power_mw": {
+          "changed_known": 2,
+          "missing_transition": 0
+        }
+      },
+      "absolute_tolerance": "0.000001",
+      "event_classification": "unclassified"
+    },
+    "timelines": {
+      "comparison_kind": "derived_to_upstream_timeline_projection",
+      "before": {
+        "sha256": "e93a6d076356040ae9374dfb1ae24f9ee521240779af7c7091f094de44721bc2",
+        "size_bytes": 246026,
+        "row_count": 621
+      },
+      "after": {
+        "sha256": "2434e0fdeb92aac9fe3eae9a4be1540ca01a3bbdd51ad3bf6222b88fd5eb13f1",
+        "size_bytes": 216241,
+        "row_count": 625
+      },
+      "matched_site_dates": 621,
+      "baseline_only": 0,
+      "candidate_only": 4,
+      "fields": {
+        "h100e": {
+          "changed_known": 11,
+          "missing_transition": 0
+        },
+        "it_power_mw": {
+          "changed_known": 11,
+          "missing_transition": 0
+        },
+        "power_mw": {
+          "changed_known": 11,
+          "missing_transition": 0
+        },
+        "buildings_operational": {
+          "changed_known": 11,
+          "missing_transition": 0
+        }
+      },
+      "construction_status_exact_changes": 8,
+      "absolute_tolerance": "0.000001",
+      "event_classification": "unclassified"
+    },
+    "models": {
+      "comparison_kind": "derived_to_upstream_model_projection",
+      "before": {
+        "sha256": "8fa0ca886fdef27a815c2b142b2d518ba392fd66c676e358226465f63cc79de4",
+        "size_bytes": 535765,
+        "row_count": 760
+      },
+      "after": {
+        "sha256": "74e3cb6811a6eba414b8396fa7484d393165ededc501133d47e759b591c77f81",
+        "size_bytes": 6979545,
+        "row_count": 3746
+      },
+      "baseline_training_observations": 760,
+      "matched_exact_identities": 760,
+      "baseline_unmatched": 0,
+      "candidate_incomplete_identity_rows": 77,
+      "candidate_duplicate_identity_groups": 1,
+      "training_compute_changed_known": 0,
+      "missing_or_nonpositive_training_compute": 0,
+      "training_compute_notes_exact_changes": 0,
+      "latest_baseline_publication_date": "2026-11-05",
+      "candidate_unique_later_publications_with_positive_compute": 2,
+      "relative_tolerance": "1E-9",
+      "event_classification": "unclassified"
+    }
+  }
+}
