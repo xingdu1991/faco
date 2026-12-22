@@ -61,3 +61,66 @@ class RefreshAuditTests(unittest.TestCase):
         self.assertEqual(classify_revision(evidence_kind="independent_physical_evidence"), "physical_change")
         with self.assertRaises(KeyError):
             classify_revision(evidence_kind="guessed")
+
+    def test_timeline_projection_and_unmatched_dates(self):
+        from provenance.refresh_audit import compare_timelines_to_derived
+        a, b = self.pair(
+            "name,valid_time,h100e,it_power_mw,power_mw,buildings_operational,construction_status\n"
+            "A,2026-01-01,10,2,3,1,planned\n"
+            "B,2026-02-01,20,,4,2,building\n",
+            "Data center,Date,H100 equivalents,IT power (MW),Power (MW),Buildings operational,Construction status\n"
+            "A,2026-01-01,15,2,3.0000001,2,online\n"
+            "B,2026-02-01,20,3,4,2,building\n"
+            "A,2026-03-01,16,2,3,2,online\n")
+        result = compare_timelines_to_derived(a, b)
+        self.assertEqual(result["matched_site_dates"], 2)
+        self.assertEqual(result["candidate_only"], 1)
+        self.assertEqual(result["fields"]["h100e"]["changed_known"], 1)
+        self.assertEqual(result["fields"]["it_power_mw"]["missing_transition"], 1)
+        self.assertEqual(result["fields"]["power_mw"]["changed_known"], 0)
+        self.assertEqual(result["construction_status_exact_changes"], 1)
+        with b.open("a") as f:
+            f.write("A,2026-01-01,15,2,3,2,online\n")
+        with self.assertRaises(ValueError):
+            compare_timelines_to_derived(a, b)
+
+    def test_models_projection_is_not_ingestion(self):
+        import csv
+        import json
+        from provenance.refresh_audit import compare_models_to_derived
+        a, b = self.root / "observations.csv", self.root / "models.csv"
+        with a.open("w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow(["date", "lab", "metric", "value", "unit", "notes"])
+            for model in ("A", "B", "C"):
+                writer.writerow(["2026-01-01", "Lab", "training_compute", "1e24",
+                                 "FLOP", json.dumps({"model": model, "Training compute notes": "old"})])
+        rows = [
+            ["A", "Lab", "2026-01-01", "1.0000000001e24", "old"],
+            ["B", "Lab", "2026-01-01", "2e24", "new"],
+            ["C", "Lab", "2026-01-01", "", "old"],
+            ["New", "Lab", "2026-02-01", "3e24", "new"],
+            ["Unknown", "Lab", "2026-02-02", "", ""],
+            ["No date", "Lab", "", "", ""],
+            ["Ambiguous", "Lab", "2026-02-03", "3e24", ""],
+            ["Ambiguous", "Lab", "2026-02-03", "4e24", ""],
+        ]
+        with b.open("w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow(["Model", "Organization", "Publication date",
+                             "Training compute (FLOP)", "Training compute notes"])
+            writer.writerows(rows)
+        result = compare_models_to_derived(a, b)
+        self.assertEqual(result["matched_exact_identities"], 3)
+        self.assertEqual(result["training_compute_changed_known"], 1)
+        self.assertEqual(result["missing_or_nonpositive_training_compute"], 1)
+        self.assertEqual(result["training_compute_notes_exact_changes"], 1)
+        self.assertEqual(result["candidate_incomplete_identity_rows"], 1)
+        self.assertEqual(result["candidate_duplicate_identity_groups"], 1)
+        self.assertEqual(result["candidate_unique_later_publications_with_positive_compute"], 1)
+        self.assertEqual(result["event_classification"], "unclassified")
+        # An ambiguity touching a served observation must fail closed.
+        with b.open("a", newline="") as f:
+            csv.writer(f).writerow(["A", "Lab", "2026-01-01", "1e24", "old"])
+        with self.assertRaises(ValueError):
+            compare_models_to_derived(a, b)

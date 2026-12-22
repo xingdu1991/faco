@@ -1,0 +1,32 @@
+{
+  "audit_commit": "44dd0e872d3aa45ea439cdd6f121e271791d0c78",
+  "audit_path": "provenance/epoch_delta_2026-12-21.json",
+  "baseline_commit": "f3989acb21cd35399cba0efbf171576d3be7d1af",
+  "baseline_cutoff": "2026-12-14",
+  "baseline_sha256": {
+    "asset_match_candidates_v2.csv": "2c7df0bc3d8fef452f550991da242df213373afb16cebbfd5c89b23a7810657a",
+    "country_compute_forecast.csv": "6a403d7f354ac16ad4ac7cc94bb0f0c195b880eb3c9f1b081a6b023f656bed42",
+    "datacenter_assets.csv": "3d66eefe8bf8d0181b5e3d7f69b823b8176797e8fc23514a8a3e10a38eaf1dfd",
+    "datacenter_forecast.csv": "103ad018a55464d8c5391056adaba94bbf2ae7949f44d0e5da967f0dc4650ed8",
+    "datacenter_history_classified.csv": "e93a6d076356040ae9374dfb1ae24f9ee521240779af7c7091f094de44721bc2",
+    "datacenter_lifecycle.csv": "449f83821b92270cdcbf0bad2a3cebefa296c99f90bee5071e370ca3a19d4878",
+    "datacenter_relationships.csv": "e8e1efd8644c4038052e011753393075fd3b21201e07d874eb958a36d174f93b",
+    "faco_dependency.graphml": "918353a86f7764eaf67964375efd285923b803c6b405971e8b9576ccb52ff55e",
+    "global_compute_forecast.csv": "6a1b6ae4dc4d0c68d12e8c4d7962b524851a0164b326c5e0d7013ff8953185bd",
+    "lab_infrastructure_details.csv": "7a01c93ce8c75da62857f6e120c7f690cb4ed2bd00410d56d6600f0b931fb009",
+    "lab_infrastructure_summary.csv": "7fc4aa8847f03fab03f690a576c732f24a81b6b13057e2d902e6b6743386dab2",
+    "observations.csv": "8fa0ca886fdef27a815c2b142b2d518ba392fd66c676e358226465f63cc79de4"
+  },
+  "gpu_clusters_unchanged": true,
+  "kind": "pinned_fixed_cohort_staging_plan",
+  "model_start_date": "2022-12-01",
+  "previous_gpu_sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+  "source_observed_utc": "2026-12-22T06:19:49.645981+00:00",
+  "source_sha256": {
+    "all_ai_models.csv": "74e3cb6811a6eba414b8396fa7484d393165ededc501133d47e759b591c77f81",
+    "data_center_timelines.csv": "2434e0fdeb92aac9fe3eae9a4be1540ca01a3bbdd51ad3bf6222b88fd5eb13f1",
+    "data_centers.csv": "75eb5e980b1ddc2ec5c295db7dc8f7d099a7c021e989a12629670f67e9fb7589",
+    "data_centers_chip_quantities.csv": "d91f3c07194dcc75753526fd820c71590cbf69e37e8efbe123d7e27332a73e22",
+    "gpu_clusters.csv": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f"
+  }
+}
