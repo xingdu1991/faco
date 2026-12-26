@@ -38,7 +38,7 @@ kbd { font:10px ui-monospace,monospace; color:#91a9b4; padding:2px 5px; border:1
 .results button:hover,.results button:focus-visible { background:#28404a; }
 .results small { display:block; margin-top:3px; color:#9eb1bc; }
 .results p { color:#a4b5bc; font-size:12px; padding:8px 12px; }
-.canvas-wrap { height:calc(100vh - 202px); min-height:500px; position:relative; overflow:hidden; border:1px solid #2c404d; background:radial-gradient(ellipse at 49% 45%,#12222c 0%,#0b131a 67%); border-radius:10px; isolation:isolate; }
+.canvas-wrap { height:calc(100vh - 214px); min-height:500px; position:relative; overflow:hidden; border:1px solid #2c404d; background:radial-gradient(ellipse at 49% 45%,#12222c 0%,#0b131a 67%); border-radius:10px; isolation:isolate; }
 #atlas { width:100%; height:100%; display:block; touch-action:none; user-select:none; cursor:grab; }
 #atlas.panning { cursor:grabbing; }
 #atlas .hit-node { cursor:pointer; outline:none; }

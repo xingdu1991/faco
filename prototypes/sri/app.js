@@ -55,15 +55,14 @@
       const d=groupById.get(a),e=groupById.get(b);edge($("macro-edges"),d,e,"#456471","",.68,1.4);
     });
     S.links.forEach(([a,b,type])=>edge($("entity-edges"),entityById.get(a),entityById.get(b),colors[type],type==="reported"?"":type==="estimate"?"5 4":"1 5",.66,1));
-    S.domains.forEach((d,i)=>{
+    S.domains.forEach(d=>{
       const g=hit(domGroup,d,()=>focusDomain(d));
       elt("circle",{r:76,fill:d.color,"fill-opacity":.032,stroke:d.color,"stroke-opacity":.34,"stroke-width":.9,"stroke-dasharray":"4 4"},null,g);
       elt("circle",{r:61,fill:"#14242e",stroke:d.color,"stroke-opacity":.85,"stroke-width":1.25,class:"focus-target"},null,g);
       elt("circle",{r:52,fill:"none",stroke:d.color,"stroke-opacity":.15},null,g);
       elt("path",{d:"M -7 -29 H 7 M 0 -36 V -22",stroke:d.color,"stroke-width":1.5},null,g);
       label(g,0,0,d.name,15,"#e3eef0",{"font-weight":620,"text-anchor":"middle"});
-      label(g,0,20,"03 ENTITIES",9,d.color,{"text-anchor":"middle","font-family":"monospace","letter-spacing":".8"});
-      label(g,0,91,String(i+1).padStart(2,"0")+" / "+d.id.toUpperCase(),8,"#7999a8",{"text-anchor":"middle","letter-spacing":"1.4","font-family":"monospace"});
+      label(g,0,20,"3 ENTITIES",9,d.color,{"text-anchor":"middle","font-family":"monospace","letter-spacing":".8"});
     });
     S.entities.forEach(e=>{
       const g=hit(entityGroup,e,()=>focusEntity(e));
@@ -72,7 +71,7 @@
       elt("rect",{x:-65,y:-23,width:130,height:46,rx:4,fill:"#14242e",stroke:"#45606e","stroke-width":1,class:"focus-target"},null,g);
       elt("rect",{x:-65,y:-23,width:3,height:46,rx:1.5,fill:c},null,g);
       elt("circle",{cx:-53,cy:-9,r:3,fill:c},null,g);
-      label(g,-45,-6,e.name,10.8,"#e2edf0",{"font-weight":600});
+      label(g,-45,-6,e.name,10.2,"#e2edf0",{"font-weight":600,...(e.name.length>=16?{textLength:101,lengthAdjust:"spacingAndGlyphs"}:{})});
       label(g,-54,10,e.value,10,c,{"font-family":"monospace","font-weight":600});
       label(g,54,10,e.status.toUpperCase(),7.4,"#a2b3bc",{"text-anchor":"end","font-family":"monospace"});
       elt("circle",{cx:e.x,cy:e.y,r:7,fill:groupById.get(e.domain).color,"fill-opacity":.8},null,$("mini-dots"));
@@ -87,7 +86,7 @@
     const pos=[{x:e.x+166,y:e.y-47},{x:e.x+166,y:e.y+45}];
     e.evidence.forEach((record,i)=>{
       const p=pos[i], c=colors[record.type];
-      edge(evGroup,e,p,c,record.type==="reported"?"":record.type==="estimate"?"5 4":"1 5",.94,1.2);
+      edge(evGroup,{x:e.x+65,y:e.y},{x:p.x-68,y:p.y},c,record.type==="reported"?"":record.type==="estimate"?"5 4":"1 5",.94,1.2);
       const g=elt("g",{transform:`translate(${p.x} ${p.y})`},null,evGroup);
       elt("rect",{x:-68,y:-24,width:136,height:48,rx:4,fill:"#1b2b35",stroke:c,"stroke-opacity":.8,"stroke-width":.75},null,g);
       label(g,-58,-9,record.type.toUpperCase(),7.8,c,{"font-family":"monospace","letter-spacing":".5"});
@@ -153,6 +152,8 @@
     const k=base*view.zoom, alpha=S.layers(view.zoom);
     activeLevel=S.levelAt(view.zoom);
     world.setAttribute("transform",`translate(${width/2} ${height/2}) scale(${k}) translate(${-view.cx} ${-view.cy})`);
+    const macroScale=width<550?Math.min(2.05,Math.max(1,.70/(base*Math.min(view.zoom,1.25)))):1;
+    domGroup.querySelectorAll(".hit-node").forEach(g=>{const d=groupById.get(g.dataset.id);g.setAttribute("transform",`translate(${d.x} ${d.y}) scale(${macroScale})`);});
     configureLayer(domGroup,alpha.macro,activeLevel===0);
     $("macro-edges").setAttribute("opacity",String(alpha.macro));
     configureLayer(entityGroup,alpha.entity,activeLevel>=1);
