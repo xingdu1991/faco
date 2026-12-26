@@ -1,0 +1,37 @@
+name: SRI prototype validation
+on:
+  pull_request:
+    paths:
+      - 'prototypes/sri/**'
+      - '.github/workflows/sri-prototype.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source and model
+        run: |
+          node --check prototypes/sri/model.js
+          node --check prototypes/sri/app.js
+          node --test prototypes/sri/tests/model.test.cjs
+      - name: Browser interaction smoke
+        run: |
+          CHROME_BIN="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          export CHROME_BIN
+          export SRI_SCREENSHOT_DIR="$RUNNER_TEMP/sri-screens"
+          node prototypes/sri/tests/browser-smoke.cjs
+      - name: Save fictional prototype screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sri-prototype-screens
+          path: ${{ runner.temp }}/sri-screens
+          if-no-files-found: ignore
+          retention-days: 7
